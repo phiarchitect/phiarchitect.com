@@ -1,0 +1,132 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "phiarchitect",
+    "org_name": "phi ARCHITECT",
+    "repo": "phiarchitect.com",
+    "repo_name": "phiarchitect.com",
+    "title": "phi ARCHITECT",
+    "base_url": "https://phiarchitect.github.io/phiarchitect.com",
+    "github_url": "https://github.com/phiarchitect/phiarchitect.com",
+    "emblem": "https://phiarchitect.github.io/phiarchitect.com/_static/logo.png"
+  },
+  "cards": {
+    "about": {
+      "id": "about",
+      "docname": "about",
+      "type": "article",
+      "title": "about",
+      "url": "https://phiarchitect.github.io/phiarchitect.com/about.html",
+      "description": "I have always been deeply interested in architecture and have had the privilege of practicing it in many different domains.",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/phiarchitect.com/_static/logo.png",
+      "image_alt": "about",
+      "labels": [
+        "about"
+      ]
+    },
+    "connect": {
+      "id": "connect",
+      "docname": "connect",
+      "type": "article",
+      "title": "connect",
+      "url": "https://phiarchitect.github.io/phiarchitect.com/connect.html",
+      "description_source": "empty",
+      "emblem": "https://phiarchitect.github.io/phiarchitect.com/_static/logo.png",
+      "image_alt": "connect"
+    },
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "phi ARCHITECT",
+      "url": "https://phiarchitect.github.io/phiarchitect.com/",
+      "description": "structure • logic • style",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/phiarchitect.com/_static/logo.png",
+      "image": "https://phiarchitect.github.io/phiarchitect.com/_images/dots.png",
+      "image_alt": "phi ARCHITECT"
+    },
+    "log/22.356-160717": {
+      "id": "log/22.356-160717",
+      "docname": "log/22.356-160717",
+      "type": "log",
+      "title": "Welcome to phiarchitect.com",
+      "url": "https://phiarchitect.github.io/phiarchitect.com/log/22.356-160717.html",
+      "description": "this is a first line",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/phiarchitect.com/_static/logo.png",
+      "image_alt": "Welcome to phiarchitect.com",
+      "facets": {
+        "date": "22.356-160717"
+      }
+    },
+    "log/24.123-194054/index": {
+      "id": "log/24.123-194054/index",
+      "docname": "log/24.123-194054/index",
+      "type": "log",
+      "title": "test log entries",
+      "url": "https://phiarchitect.github.io/phiarchitect.com/log/24.123-194054/",
+      "description_source": "empty",
+      "emblem": "https://phiarchitect.github.io/phiarchitect.com/_static/logo.png",
+      "image": "https://phiarchitect.github.io/phiarchitect.com/_images/dots.png",
+      "image_alt": "test log entries",
+      "facets": {
+        "date": "24.123-194054"
+      }
+    },
+    "logs": {
+      "id": "logs",
+      "docname": "logs",
+      "type": "article",
+      "title": "logs",
+      "url": "https://phiarchitect.github.io/phiarchitect.com/logs.html",
+      "description": "blog-tags blog-categories blog-drafts blog-archives blog-posts blog-feed",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/phiarchitect.com/_static/logo.png",
+      "image_alt": "logs"
+    },
+    "mission/index": {
+      "id": "mission/index",
+      "docname": "mission/index",
+      "type": "article",
+      "title": "mission",
+      "url": "https://phiarchitect.github.io/phiarchitect.com/mission/",
+      "description_source": "empty",
+      "emblem": "https://phiarchitect.github.io/phiarchitect.com/_static/logo.png",
+      "image_alt": "mission"
+    },
+    "orgs": {
+      "id": "orgs",
+      "docname": "orgs",
+      "type": "article",
+      "title": "organizations",
+      "url": "https://phiarchitect.github.io/phiarchitect.com/orgs.html",
+      "description": "phi ARCHITECT has created three organizations to contain the research and development of his primary interests around geometry, systems architecture and music.",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/phiarchitect.com/_static/logo.png",
+      "image_alt": "organizations",
+      "labels": [
+        "orgs"
+      ]
+    },
+    "projects": {
+      "id": "projects",
+      "docname": "projects",
+      "type": "article",
+      "title": "projects",
+      "url": "https://phiarchitect.github.io/phiarchitect.com/projects.html",
+      "description_source": "empty",
+      "emblem": "https://phiarchitect.github.io/phiarchitect.com/_static/logo.png",
+      "image_alt": "projects",
+      "labels": [
+        "projects"
+      ]
+    }
+  },
+  "labels": {
+    "about": "about",
+    "orgs": "orgs",
+    "projects": "projects"
+  }
+}
