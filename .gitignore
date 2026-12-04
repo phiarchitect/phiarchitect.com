@@ -1,6 +1,6 @@
 __pycache__
 .doctrees
-tags
+/tags
 *.swp
 *.egg-info/
 *.egg-info

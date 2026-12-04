@@ -1,13 +1,16 @@
-logs
-====
+:navigation: header
+:order: 4
+:nav_title: Log
+:description: Chronological log and milestones of phi ARCHITECT.
 
-:ref:`blog-tags`
-:ref:`blog-categories`
-:ref:`blog-drafts`
-:ref:`blog-archives`
-:ref:`blog-posts`
-:ref:`blog-feed`
+===
+Log
+===
 
-.. postlist::
-   :excerpts:
-   :expand: more
+.. rubric:: Milestones, Releases & Architectural Notes
+
+.. collection::
+   :type: log
+   :recursive:
+   :sort: date
+   :reverse:

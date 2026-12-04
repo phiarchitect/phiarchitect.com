@@ -1,28 +1,15 @@
 phiarchitect.com
 ================
 
-this is the content repository for phiarchitect.com
+**Live Site:** `https://phiarchitect.com <https://phiarchitect.com>`_
 
-.. contents::
-   :backlinks: none
+Content repository for **phiarchitect.com** — the central portal for **phi ARCHITECT** (`fabrica`, `holonica`, `orders`, `mount_angel`, `GOR-9`) and its four sister GitHub organizations (`GEOMETOR`, `PHOTON platform`, `phi-WORKS`, and `HARMONIC resonance`).
 
+Build & Verification
+--------------------
 
-Mission
--------
+This site is statically generated with `PHOTON publish <https://github.com/photon-platform/publish>`_ (Sphinx + Foundation theme):
 
-Be the primary index for all content related to **phi ARCHITECT**
+.. code-block:: bash
 
-Configuration
--------------
-
-This site is statically generated with Sphinx_ and ABlog_.
-
-Run `./build.sh` to clear, build, and publish
-
-.. Generated with photon-sphinx-theme_
-
-
-.. _Sphinx: https://www.sphinx-doc.org/en/master/index.html
-.. _ABlog: https://ablog.readthedocs.io/en/latest/
-.. .. _photon-sphinx-theme: https://github.com/photon-platform/photon-sphinx-theme
-
+   publish build --repo /home/phi/PROJECTS/phiarchitect/phiarchitect.com --jobs 4 --json

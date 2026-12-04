@@ -1,7 +1,6 @@
 #!/usr/bin/env bash
+set -euo pipefail
 
-ablog clean
-ablog build
-echo 'phiarchitect.com' > docs/CNAME
-ablog serve
-
+REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+publish clean --repo "$REPO_DIR"
+publish build --repo "$REPO_DIR" --jobs 4

@@ -6,21 +6,23 @@
     "repo": "phiarchitect.com",
     "repo_name": "phiarchitect.com",
     "title": "phi ARCHITECT",
-    "base_url": "https://phiarchitect.github.io/phiarchitect.com",
+    "base_url": "https://phiarchitect.com",
     "github_url": "https://github.com/phiarchitect/phiarchitect.com",
-    "emblem": "https://phiarchitect.github.io/phiarchitect.com/_static/logo.png"
+    "emblem": "https://phiarchitect.com/_static/logo.png"
   },
   "cards": {
     "about": {
       "id": "about",
       "docname": "about",
       "type": "article",
-      "title": "about",
-      "url": "https://phiarchitect.github.io/phiarchitect.com/about.html",
-      "description": "I have always been deeply interested in architecture and have had the privilege of practicing it in many different domains.",
-      "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/phiarchitect.com/_static/logo.png",
-      "image_alt": "about",
+      "title": "About",
+      "url": "https://phiarchitect.com/about.html",
+      "kicker": "phi ARCHITECT • phiarchitect.com",
+      "description": "About phi ARCHITECT — practicing architecture as order across built space, symbolic geometry, 3D CAD/BIM, publishing tools, and music.",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.com/_static/logo.png",
+      "image": "https://phiarchitect.com/_static/phi-headshot-sqr.jpg",
+      "image_alt": "phi ARCHITECT portrait",
       "labels": [
         "about"
       ]
@@ -29,83 +31,134 @@
       "id": "connect",
       "docname": "connect",
       "type": "article",
-      "title": "connect",
-      "url": "https://phiarchitect.github.io/phiarchitect.com/connect.html",
-      "description_source": "empty",
-      "emblem": "https://phiarchitect.github.io/phiarchitect.com/_static/logo.png",
-      "image_alt": "connect"
+      "title": "Connect",
+      "url": "https://phiarchitect.com/connect.html",
+      "kicker": "phi ARCHITECT • phiarchitect.com",
+      "description": "Connect with phi ARCHITECT across GitHub, YouTube, X, LinkedIn, and sister web portals.",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.com/_static/logo.png",
+      "image_alt": "Connect"
     },
     "index": {
       "id": "index",
       "docname": "index",
       "type": "project",
       "title": "phi ARCHITECT",
-      "url": "https://phiarchitect.github.io/phiarchitect.com/",
-      "description": "structure • logic • style",
-      "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/phiarchitect.com/_static/logo.png",
-      "image": "https://phiarchitect.github.io/phiarchitect.com/_images/dots.png",
-      "image_alt": "phi ARCHITECT"
+      "url": "https://phiarchitect.com/",
+      "kicker": "phi ARCHITECT • phiarchitect.com",
+      "description": "Central portal of phi ARCHITECT — grounded AI architecture (fabrica), living architecture (holonica), classical architectural orders, Mount Angel Abbey Library, GOR-9, and four open-source organizations.",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.com/_static/logo.png",
+      "image": "https://phiarchitect.com/_static/phi-headshot-sqr.jpg",
+      "image_alt": "phi ARCHITECT portrait"
     },
     "log/22.356-160717": {
       "id": "log/22.356-160717",
       "docname": "log/22.356-160717",
       "type": "log",
       "title": "Welcome to phiarchitect.com",
-      "url": "https://phiarchitect.github.io/phiarchitect.com/log/22.356-160717.html",
-      "description": "this is a first line",
-      "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/phiarchitect.com/_static/logo.png",
+      "url": "https://phiarchitect.com/log/22.356-160717.html",
+      "kicker": "phi ARCHITECT • phiarchitect.com",
+      "description": "Initial launch placeholder entry for phiarchitect.com.",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.com/_static/logo.png",
       "image_alt": "Welcome to phiarchitect.com",
       "facets": {
-        "date": "22.356-160717"
+        "author": "phi ARCHITECT",
+        "date": "22.356-160717",
+        "tags": [
+          "launch"
+        ],
+        "categories": [
+          "status"
+        ]
       }
     },
     "log/24.123-194054/index": {
       "id": "log/24.123-194054/index",
       "docname": "log/24.123-194054/index",
       "type": "log",
-      "title": "test log entries",
-      "url": "https://phiarchitect.github.io/phiarchitect.com/log/24.123-194054/",
-      "description_source": "empty",
-      "emblem": "https://phiarchitect.github.io/phiarchitect.com/_static/logo.png",
-      "image": "https://phiarchitect.github.io/phiarchitect.com/_images/dots.png",
-      "image_alt": "test log entries",
+      "title": "Test Log Entries",
+      "url": "https://phiarchitect.com/log/24.123-194054/",
+      "kicker": "phi ARCHITECT • phiarchitect.com",
+      "description": "Early visual log test entry with image rendering on phiarchitect.com.",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.com/_static/logo.png",
+      "image": "https://phiarchitect.com/_images/dots.png",
+      "image_alt": "Test pattern image",
       "facets": {
-        "date": "24.123-194054"
+        "author": "phi ARCHITECT",
+        "date": "24.123-194054",
+        "tags": [
+          "log"
+        ],
+        "categories": [
+          "status"
+        ]
+      }
+    },
+    "log/26.337-163000/index": {
+      "id": "log/26.337-163000/index",
+      "docname": "log/26.337-163000/index",
+      "type": "log",
+      "title": "Twin Anchors, Five-Org Orders Network & phiarchitect.com Portal Upgrade",
+      "url": "https://phiarchitect.com/log/26.337-163000/",
+      "kicker": "phi ARCHITECT • phiarchitect.com",
+      "description": "Launched the twin architectural anchors (fabrica & holonica), established the five-organization Orders Protocol network, and modernized phiarchitect.com on the PHOTON publish Foundation theme.",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.com/_static/logo.png",
+      "image_alt": "Twin Anchors, Five-Org Orders Network & phiarchitect.com Portal Upgrade",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.337-163000",
+        "tags": [
+          "fabrica",
+          "holonica",
+          "orders",
+          "phi-works",
+          "portal"
+        ],
+        "categories": [
+          "architecture",
+          "portal"
+        ]
       }
     },
     "logs": {
       "id": "logs",
       "docname": "logs",
       "type": "article",
-      "title": "logs",
-      "url": "https://phiarchitect.github.io/phiarchitect.com/logs.html",
-      "description": "blog-tags blog-categories blog-drafts blog-archives blog-posts blog-feed",
-      "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/phiarchitect.com/_static/logo.png",
-      "image_alt": "logs"
+      "title": "Log",
+      "url": "https://phiarchitect.com/logs.html",
+      "kicker": "phi ARCHITECT • phiarchitect.com",
+      "description": "Chronological log and milestones of phi ARCHITECT.",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.com/_static/logo.png",
+      "image_alt": "Log"
     },
     "mission/index": {
       "id": "mission/index",
       "docname": "mission/index",
       "type": "article",
-      "title": "mission",
-      "url": "https://phiarchitect.github.io/phiarchitect.com/mission/",
-      "description_source": "empty",
-      "emblem": "https://phiarchitect.github.io/phiarchitect.com/_static/logo.png",
-      "image_alt": "mission"
+      "title": "Mission",
+      "url": "https://phiarchitect.com/mission/",
+      "kicker": "phi ARCHITECT • phiarchitect.com",
+      "description": "Architectural ethos of phi ARCHITECT — uniting structure, logic, and style across classical orders, grounded AI craft, living systems, and exact geometry.",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.com/_static/logo.png",
+      "image_alt": "Mission"
     },
     "orgs": {
       "id": "orgs",
       "docname": "orgs",
       "type": "article",
-      "title": "organizations",
-      "url": "https://phiarchitect.github.io/phiarchitect.com/orgs.html",
-      "description": "phi ARCHITECT has created three organizations to contain the research and development of his primary interests around geometry, systems architecture and music.",
-      "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/phiarchitect.com/_static/logo.png",
-      "image_alt": "organizations",
+      "title": "Organizations",
+      "url": "https://phiarchitect.com/orgs.html",
+      "kicker": "phi ARCHITECT • phiarchitect.com",
+      "description": "The four GitHub organizations founded by phi ARCHITECT — GEOMETOR, PHOTON platform, phi-WORKS, and HARMONIC resonance.",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.com/_static/logo.png",
+      "image_alt": "Organizations",
       "labels": [
         "orgs"
       ]
@@ -114,11 +167,13 @@
       "id": "projects",
       "docname": "projects",
       "type": "article",
-      "title": "projects",
-      "url": "https://phiarchitect.github.io/phiarchitect.com/projects.html",
-      "description_source": "empty",
-      "emblem": "https://phiarchitect.github.io/phiarchitect.com/_static/logo.png",
-      "image_alt": "projects",
+      "title": "Projects",
+      "url": "https://phiarchitect.com/projects.html",
+      "kicker": "phi ARCHITECT • phiarchitect.com",
+      "description": "Active architectural anchors, canonical orders, 3D reconstructions, broadcast worlds, and studies under phiarchitect.",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.com/_static/logo.png",
+      "image_alt": "Projects",
       "labels": [
         "projects"
       ]
