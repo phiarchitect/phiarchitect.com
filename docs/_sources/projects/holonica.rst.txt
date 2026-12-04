@@ -1,5 +1,9 @@
 :type: project
 :order: 2
+:kinds: Anchors
+:topics: Living Systems, Architecture, Geometry
+:site_url: https://phiarchitect.github.io/holonica/
+:github_url: https://github.com/phiarchitect/holonica
 :kicker: Theoretical Anchor • phiarchitect/holonica
 :subtitle: Experimental living architecture — "bodies living in bodies"
 :card_image: _static/medallions/holonica.svg

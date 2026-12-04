@@ -218,7 +218,19 @@
       "description_source": "meta",
       "emblem": "https://phiarchitect.com/_static/logo.png",
       "image": "https://phiarchitect.com/_static/logos/geometor.svg",
-      "image_alt": "GEOMETOR"
+      "image_alt": "GEOMETOR",
+      "facets": {
+        "site_url": "https://geometor.com",
+        "github_url": "https://github.com/geometor",
+        "kinds": [
+          "Core Mission"
+        ],
+        "topics": [
+          "Geometry",
+          "Scriptorium",
+          "Reasoning"
+        ]
+      }
     },
     "orgs/harmonic-resonance": {
       "id": "orgs/harmonic-resonance",
@@ -233,7 +245,19 @@
       "description_source": "meta",
       "emblem": "https://phiarchitect.com/_static/logo.png",
       "image": "https://phiarchitect.com/_static/logos/harmonic-resonance.svg",
-      "image_alt": "HARMONIC resonance"
+      "image_alt": "HARMONIC resonance",
+      "facets": {
+        "site_url": "https://harmonic-resonance.github.io",
+        "github_url": "https://github.com/harmonic-resonance",
+        "kinds": [
+          "Studio"
+        ],
+        "topics": [
+          "Music",
+          "Tuning",
+          "Groove"
+        ]
+      }
     },
     "orgs/index": {
       "id": "orgs/index",
@@ -264,7 +288,18 @@
       "description_source": "meta",
       "emblem": "https://phiarchitect.com/_static/logo.png",
       "image": "https://phiarchitect.com/_static/logos/phi-works.svg",
-      "image_alt": "phi-WORKS"
+      "image_alt": "phi-WORKS",
+      "facets": {
+        "github_url": "https://github.com/phi-WORKS",
+        "kinds": [
+          "Studio"
+        ],
+        "topics": [
+          "BIM / CAD",
+          "Fabrication",
+          "Habitat"
+        ]
+      }
     },
     "orgs/phiarchitect": {
       "id": "orgs/phiarchitect",
@@ -279,7 +314,18 @@
       "description_source": "meta",
       "emblem": "https://phiarchitect.com/_static/logo.png",
       "image": "https://phiarchitect.com/_static/logos/phiarchitect.png",
-      "image_alt": "phi ARCHITECT"
+      "image_alt": "phi ARCHITECT",
+      "facets": {
+        "github_url": "https://github.com/phiarchitect",
+        "kinds": [
+          "Studio"
+        ],
+        "topics": [
+          "Architecture",
+          "Living Systems",
+          "Broadcast"
+        ]
+      }
     },
     "orgs/photon": {
       "id": "orgs/photon",
@@ -294,7 +340,19 @@
       "description_source": "meta",
       "emblem": "https://phiarchitect.com/_static/logo.png",
       "image": "https://phiarchitect.com/_static/logos/photon.png",
-      "image_alt": "PHOTON platform"
+      "image_alt": "PHOTON platform",
+      "facets": {
+        "site_url": "https://photon-platform.github.io",
+        "github_url": "https://github.com/photon-platform",
+        "kinds": [
+          "Core Mission"
+        ],
+        "topics": [
+          "Publishing",
+          "Hypertext",
+          "Tooling"
+        ]
+      }
     },
     "projects/fabrica": {
       "id": "projects/fabrica",
@@ -309,7 +367,19 @@
       "description_source": "meta",
       "emblem": "https://phiarchitect.com/_static/logo.png",
       "image": "https://phiarchitect.com/_static/medallions/fabrica.svg",
-      "image_alt": "Fabrica"
+      "image_alt": "Fabrica",
+      "facets": {
+        "site_url": "https://phiarchitect.github.io/fabrica/",
+        "github_url": "https://github.com/phiarchitect/fabrica",
+        "kinds": [
+          "Anchors"
+        ],
+        "topics": [
+          "Architecture",
+          "BIM / CAD",
+          "CNC Timber"
+        ]
+      }
     },
     "projects/gor-9": {
       "id": "projects/gor-9",
@@ -324,7 +394,19 @@
       "description_source": "meta",
       "emblem": "https://phiarchitect.com/_static/logo.png",
       "image": "https://phiarchitect.com/_static/medallions/gor-9.svg",
-      "image_alt": "GOR-9 • Galactic Outpost Radio"
+      "image_alt": "GOR-9 • Galactic Outpost Radio",
+      "facets": {
+        "site_url": "https://phiarchitect.github.io/GOR-9/",
+        "github_url": "https://github.com/phiarchitect/GOR-9",
+        "kinds": [
+          "Flagship Works"
+        ],
+        "topics": [
+          "Broadcast",
+          "3D WebGL",
+          "Sci-Fi"
+        ]
+      }
     },
     "projects/holonica": {
       "id": "projects/holonica",
@@ -339,7 +421,19 @@
       "description_source": "meta",
       "emblem": "https://phiarchitect.com/_static/logo.png",
       "image": "https://phiarchitect.com/_static/medallions/holonica.svg",
-      "image_alt": "Holonica"
+      "image_alt": "Holonica",
+      "facets": {
+        "site_url": "https://phiarchitect.github.io/holonica/",
+        "github_url": "https://github.com/phiarchitect/holonica",
+        "kinds": [
+          "Anchors"
+        ],
+        "topics": [
+          "Living Systems",
+          "Architecture",
+          "Geometry"
+        ]
+      }
     },
     "projects/index": {
       "id": "projects/index",
@@ -370,7 +464,19 @@
       "description_source": "meta",
       "emblem": "https://phiarchitect.com/_static/logo.png",
       "image": "https://phiarchitect.com/_static/medallions/mount-angel.svg",
-      "image_alt": "Mount Angel Abbey Library"
+      "image_alt": "Mount Angel Abbey Library",
+      "facets": {
+        "site_url": "https://phiarchitect.github.io/mount_angel/",
+        "github_url": "https://github.com/phiarchitect/mount_angel",
+        "kinds": [
+          "Flagship Works"
+        ],
+        "topics": [
+          "Architecture",
+          "BIM / CAD",
+          "3D Reconstruction"
+        ]
+      }
     },
     "projects/orders": {
       "id": "projects/orders",
@@ -385,7 +491,19 @@
       "description_source": "meta",
       "emblem": "https://phiarchitect.com/_static/logo.png",
       "image": "https://phiarchitect.com/_static/medallions/orders.svg",
-      "image_alt": "Architectural Orders"
+      "image_alt": "Architectural Orders",
+      "facets": {
+        "site_url": "https://phiarchitect.github.io/orders/",
+        "github_url": "https://github.com/phiarchitect/orders",
+        "kinds": [
+          "Canons"
+        ],
+        "topics": [
+          "Architecture",
+          "Classification",
+          "Geometry"
+        ]
+      }
     }
   },
   "labels": {

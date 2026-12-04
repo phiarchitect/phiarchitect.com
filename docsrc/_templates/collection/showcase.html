@@ -1,0 +1,8 @@
+<section class="directory-section {% if collection.class %}{{ collection.class }}{% endif %}">
+  <div class="collection layout-cards collection-directory-grid">
+{%- set is_directory = true -%}
+{%- for article in collection.articles %}
+{%    include "components/card.html" %}
+{%- endfor %}
+  </div>
+</section>

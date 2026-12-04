@@ -1,5 +1,8 @@
 :type: org
 :order: 3
+:kinds: Studio
+:topics: Architecture, Living Systems, Broadcast
+:github_url: https://github.com/phiarchitect
 :kicker: Studio Organization • Architecture & Broadcast Worlds
 :subtitle: Grounded craft, living-systems theory, measured reconstructions & deep-space radio
 :card_image: _static/logos/phiarchitect.png

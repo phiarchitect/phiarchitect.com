@@ -1,5 +1,9 @@
 :type: org
 :order: 2
+:kinds: Core Mission
+:topics: Publishing, Hypertext, Tooling
+:site_url: https://photon-platform.github.io
+:github_url: https://github.com/photon-platform
 :kicker: Organization • Knowledge & Publishing Infrastructure
 :subtitle: Tools for gathering, curating, publishing, and broadcasting knowledge
 :card_image: _static/logos/photon.png

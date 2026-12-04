@@ -1,5 +1,9 @@
 :type: project
 :order: 4
+:kinds: Flagship Works
+:topics: Architecture, BIM / CAD, 3D Reconstruction
+:site_url: https://phiarchitect.github.io/mount_angel/
+:github_url: https://github.com/phiarchitect/mount_angel
 :kicker: Digital 3D Reconstruction • phiarchitect/mount_angel
 :subtitle: Alvar Aalto's Mount Angel Abbey Library (1970)
 :card_image: _static/medallions/mount-angel.svg

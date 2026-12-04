@@ -11,12 +11,12 @@ Projects
 
 .. rubric:: Inside the ``phiarchitect`` Studio Organization & Cross-Org Orders Network
 
-While **GEOMETOR**, **PHOTON platform**, **phi-WORKS**, and **HARMONIC resonance** each maintain their own dedicated portals and repositories (see :doc:`/orgs/index`), the ``phiarchitect`` organization houses our architectural anchors, measured 3D reconstructions, and broadcast worlds — each represented by its own compass-and-straightedge medallion.
+While **GEOMETOR**, **PHOTON platform**, **phi-WORKS**, and **HARMONIC resonance** each maintain their own dedicated portals and repositories (see :doc:`/orgs/index`), the ``phiarchitect`` organization houses our architectural anchors, measured 3D reconstructions, and broadcast worlds — each represented by its own **compass-and-straightedge medallion**. Filter by **kind** or **topic**, search by name or description, and switch between card, banner, or list views.
 
 .. collection::
+   :template: collection/directory.html
    :type: project
    :sort: order
-   :layout: hero
 
 ----
 

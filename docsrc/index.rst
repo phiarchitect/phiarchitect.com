@@ -17,7 +17,7 @@ The Five Organizations
 ----------------------
 
 .. collection::
-   :class: layout-cards
+   :template: collection/showcase.html
 
    orgs/geometor
    orgs/photon
@@ -25,7 +25,7 @@ The Five Organizations
    orgs/phi-works
    orgs/harmonic-resonance
 
-See :doc:`orgs/index` for full organization hero dossiers and repository links.
+See :doc:`orgs/index` for the searchable organization directory and repository dossiers.
 
 ``phiarchitect`` Studio Projects
 --------------------------------
@@ -33,7 +33,7 @@ See :doc:`orgs/index` for full organization hero dossiers and repository links.
 Inside the ``phiarchitect`` studio organization, architectural anchors, measured reconstructions, and broadcast worlds each carry their own compass-and-straightedge medallion:
 
 .. collection::
-   :class: layout-cards
+   :template: collection/showcase.html
 
    projects/fabrica
    projects/holonica
@@ -41,7 +41,7 @@ Inside the ``phiarchitect`` studio organization, architectural anchors, measured
    projects/mount-angel
    projects/gor-9
 
-See :doc:`projects/index` for full project dossiers and the five-organization ``orders`` network.
+See :doc:`projects/index` for the searchable project directory and the five-organization ``orders`` network.
 
 ----
 

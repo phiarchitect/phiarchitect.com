@@ -1,5 +1,9 @@
 :type: org
 :order: 1
+:kinds: Core Mission
+:topics: Geometry, Scriptorium, Reasoning
+:site_url: https://geometor.com
+:github_url: https://github.com/geometor
 :kicker: Organization • Exact Symbolic Geometry
 :subtitle: Exploring the architecture of all that is
 :card_image: _static/logos/geometor.svg

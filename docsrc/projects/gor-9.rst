@@ -1,5 +1,9 @@
 :type: project
 :order: 5
+:kinds: Flagship Works
+:topics: Broadcast, 3D WebGL, Sci-Fi
+:site_url: https://phiarchitect.github.io/GOR-9/
+:github_url: https://github.com/phiarchitect/GOR-9
 :kicker: Sci-Fi Broadcast World • phiarchitect/GOR-9
 :subtitle: Galactic Outpost Radio — 14,285.7 kHz USB • Oort Cloud Sector 9
 :card_image: _static/medallions/gor-9.svg
