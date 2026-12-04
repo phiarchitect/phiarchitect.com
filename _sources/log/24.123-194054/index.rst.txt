@@ -1,14 +1,15 @@
-test log entries
+:date: 24.123-194054
+:author: phi ARCHITECT
+:type: log
+:categories: status
+:tags: log
+:description: Early visual log test entry with image rendering on phiarchitect.com.
+
+================
+Test Log Entries
 ================
 
-.. 24.123-194054
-   
-.. post::  
-   :image: 1
-   :tags: 
-   :category: 
-
-short excerpt
-
+Early visual verification entry testing figure embedding in the site log.
 
 .. image:: dots.png
+   :alt: Test pattern image

@@ -1,10 +1,12 @@
+:date: 22.356-160717
+:author: phi ARCHITECT
+:type: log
+:categories: status
+:tags: launch
+:description: Initial launch placeholder entry for phiarchitect.com.
+
+===========================
 Welcome to phiarchitect.com
 ===========================
 
-.. post::  22.356-160717
-   :tags: 
-   :category: STATUS
-
-   this is an excerpt
-
-this is a first line
+Initial milestone log entry marking the creation of **phiarchitect.com**.
