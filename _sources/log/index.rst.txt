@@ -15,3 +15,9 @@ Ongoing research, releases, architectural experiments, and design lessons logged
    :type: log
    :sort: date
    :reverse:
+
+.. toctree::
+   :hidden:
+   :glob:
+
+   */index

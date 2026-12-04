@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240" width="420" height="240" role="img" aria-label="phi-WORKS">
+  <rect width="420" height="240" rx="14" fill="#0d1017"/>
+  <g transform="translate(172, 120)">
+    <text x="-32" y="18" text-anchor="end" font-family="'Fira Sans Condensed', 'Fira Sans', system-ui, sans-serif" font-size="60" font-weight="500" letter-spacing="0.5" fill="#f3ede3">phi</text>
+    <g transform="translate(-2, -1)">
+      <circle cx="0" cy="0" r="21" fill="#e62626"/>
+      <polygon points="0,-17.5 15.16,-8.75 15.16,8.75 0,17.5 -15.16,8.75 -15.16,-8.75" fill="#0d1017" stroke="#e62626" stroke-width="1"/>
+    </g>
+    <text x="28" y="18" text-anchor="start" font-family="'Fira Sans Condensed', 'Fira Sans', system-ui, sans-serif" font-size="52" font-weight="600" letter-spacing="1.5" fill="#f3ede3">WORKS</text>
+  </g>
+</svg>

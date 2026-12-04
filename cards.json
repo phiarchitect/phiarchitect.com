@@ -148,6 +148,38 @@
         ]
       }
     },
+    "log/26.338-041000/index": {
+      "id": "log/26.338-041000/index",
+      "docname": "log/26.338-041000/index",
+      "type": "log",
+      "title": "Mount Angel Abbey Library: Field Survey, Camera-Station Floor Plans & Deep Interior Rebuild",
+      "url": "https://phiarchitect.com/log/26.338-041000/",
+      "kicker": "phi ARCHITECT • phiarchitect.com",
+      "description": "Organizing 109 November 2026 site-visit photos of Alvar Aalto’s Mount Angel Abbey Library, archiving raw media to Google Drive, plotting all camera stations onto canonical WP #3 floor plans, and rebuilding the 3D model across Lobby…",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.com/_static/logo.png",
+      "image": "https://phiarchitect.com/_images/plan_level3.svg",
+      "image_alt": "Mount Angel Abbey Library: Field Survey, Camera-Station Floor Plans & Deep Interior Rebuild",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.338-041000",
+        "tags": [
+          "mountangel",
+          "aalto",
+          "ingetrazo",
+          "photography",
+          "field-survey",
+          "bookcases",
+          "studio-archive",
+          "floor-plans"
+        ],
+        "categories": [
+          "chronicle",
+          "architecture",
+          "mountangel"
+        ]
+      }
+    },
     "log/index": {
       "id": "log/index",
       "docname": "log/index",
@@ -173,40 +205,192 @@
       "emblem": "https://phiarchitect.com/_static/logo.png",
       "image_alt": "Mission"
     },
-    "orgs": {
-      "id": "orgs",
-      "docname": "orgs",
+    "orgs/geometor": {
+      "id": "orgs/geometor",
+      "docname": "orgs/geometor",
+      "type": "org",
+      "title": "GEOMETOR",
+      "url": "https://phiarchitect.com/orgs/geometor.html",
+      "subtitle": "Exploring the architecture of all that is",
+      "kicker": "phi ARCHITECT • phiarchitect.com",
+      "hero_kicker": "Organization • Exact Symbolic Geometry",
+      "description": "60+ interconnected repositories uniting 100% exact symbolic SymPy compass-and-straightedge geometry, 70+ Digital Scriptorium Book Codices across 39 classical authors, mathematical catalogs, living phyllotaxis, and neuro-symbolic ARC…",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.com/_static/logo.png",
+      "image": "https://phiarchitect.com/_static/logos/geometor.svg",
+      "image_alt": "GEOMETOR"
+    },
+    "orgs/harmonic-resonance": {
+      "id": "orgs/harmonic-resonance",
+      "docname": "orgs/harmonic-resonance",
+      "type": "org",
+      "title": "HARMONIC resonance",
+      "url": "https://phiarchitect.com/orgs/harmonic-resonance.html",
+      "subtitle": "Code for good vibrations",
+      "kicker": "phi ARCHITECT • phiarchitect.com",
+      "hero_kicker": "Organization • Musicology, Tuning & Groove",
+      "description": "Musicology, exact-rational tuning canons, isolated multitrack stem rehearsal (groove), Chord Sheet Markup Language (chordulator), MIDI utilities, chant traditions, and Euler 5-limit Tonnetz orders.",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.com/_static/logo.png",
+      "image": "https://phiarchitect.com/_static/logos/harmonic-resonance.svg",
+      "image_alt": "HARMONIC resonance"
+    },
+    "orgs/index": {
+      "id": "orgs/index",
+      "docname": "orgs/index",
       "type": "article",
       "title": "Organizations",
-      "url": "https://phiarchitect.com/orgs.html",
+      "url": "https://phiarchitect.com/orgs/",
       "kicker": "phi ARCHITECT • phiarchitect.com",
       "description": "The five peer GitHub organizations and studios of phi ARCHITECT — GEOMETOR, PHOTON platform, phi ARCHITECT, phi-WORKS, and HARMONIC resonance.",
       "description_source": "meta",
       "emblem": "https://phiarchitect.com/_static/logo.png",
-      "image_alt": "Organizations",
+      "image": "https://phiarchitect.com/_static/logos/geometor.svg",
+      "image_alt": "GEOMETOR Medallion",
       "labels": [
         "orgs"
       ]
     },
-    "projects": {
-      "id": "projects",
-      "docname": "projects",
-      "type": "article",
-      "title": "Projects",
-      "url": "https://phiarchitect.com/projects.html",
+    "orgs/phi-works": {
+      "id": "orgs/phi-works",
+      "docname": "orgs/phi-works",
+      "type": "org",
+      "title": "phi-WORKS",
+      "url": "https://phiarchitect.com/orgs/phi-works.html",
+      "subtitle": "Physical design, 3D CAD/BIM, DIY fabrication, and habitat operations",
       "kicker": "phi ARCHITECT • phiarchitect.com",
-      "description": "Active projects within the phiarchitect studio organization — fabrica, holonica, orders, Mount Angel Abbey Library, GOR-9, and the cross-org Orders Network.",
+      "hero_kicker": "Organization • 3D CAD/BIM & Physical Fabrication",
+      "description": "Bridging digital design and the material world — home of IngeTrazo (offline 3D architectural/BIM modeller), Maker (parametric FreeCAD fabrication), fabrication & habitat orders, and property/greenhouse operations apps.",
       "description_source": "meta",
       "emblem": "https://phiarchitect.com/_static/logo.png",
-      "image_alt": "Projects",
+      "image": "https://phiarchitect.com/_static/logos/phi-works.svg",
+      "image_alt": "phi-WORKS"
+    },
+    "orgs/phiarchitect": {
+      "id": "orgs/phiarchitect",
+      "docname": "orgs/phiarchitect",
+      "type": "org",
+      "title": "phi ARCHITECT",
+      "url": "https://phiarchitect.com/orgs/phiarchitect.html",
+      "subtitle": "Grounded craft, living-systems theory, measured reconstructions & deep-space radio",
+      "kicker": "phi ARCHITECT • phiarchitect.com",
+      "hero_kicker": "Studio Organization • Architecture & Broadcast Worlds",
+      "description": "Personal studio operating as a peer organization with its own architectural anchors (fabrica, holonica), classical building orders, Alvar Aalto’s Mount Angel Abbey Library 3D reconstruction, and GOR-9 Galactic Outpost Radio.",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.com/_static/logo.png",
+      "image": "https://phiarchitect.com/_static/logos/phiarchitect.png",
+      "image_alt": "phi ARCHITECT"
+    },
+    "orgs/photon": {
+      "id": "orgs/photon",
+      "docname": "orgs/photon",
+      "type": "org",
+      "title": "PHOTON platform",
+      "url": "https://phiarchitect.com/orgs/photon.html",
+      "subtitle": "Tools for gathering, curating, publishing, and broadcasting knowledge",
+      "kicker": "phi ARCHITECT • phiarchitect.com",
+      "hero_kicker": "Organization • Knowledge & Publishing Infrastructure",
+      "description": "The software workshop powering every site, Book Codex, situational cockpit, studio log, and QHD broadcast across all five organizations — paired with hypertext pioneer archives for Douglas Engelbart and Ted Nelson.",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.com/_static/logo.png",
+      "image": "https://phiarchitect.com/_static/logos/photon.png",
+      "image_alt": "PHOTON platform"
+    },
+    "projects/fabrica": {
+      "id": "projects/fabrica",
+      "docname": "projects/fabrica",
+      "type": "project",
+      "title": "Fabrica",
+      "url": "https://phiarchitect.com/projects/fabrica.html",
+      "subtitle": "Grounded AI-augmented architectural practice",
+      "kicker": "phi ARCHITECT • phiarchitect.com",
+      "hero_kicker": "Instrumental Anchor • phiarchitect/fabrica",
+      "description": "Translates Douglas Engelbart’s Augmented Architect Workshop into real trades, building codes, IngeTrazo BIM/IFC, FreeCAD fabrication, 90° CNC timber tectonics (Timber Tectonics 2026), and a live Project Lessons Ledger.",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.com/_static/logo.png",
+      "image": "https://phiarchitect.com/_static/medallions/fabrica.svg",
+      "image_alt": "Fabrica"
+    },
+    "projects/gor-9": {
+      "id": "projects/gor-9",
+      "docname": "projects/gor-9",
+      "type": "project",
+      "title": "GOR-9 • Galactic Outpost Radio",
+      "url": "https://phiarchitect.com/projects/gor-9.html",
+      "subtitle": "Galactic Outpost Radio — 14,285.7 kHz USB • Oort Cloud Sector 9",
+      "kicker": "phi ARCHITECT • phiarchitect.com",
+      "hero_kicker": "Sci-Fi Broadcast World • phiarchitect/GOR-9",
+      "description": "Deep-space sci-fi broadcast world transmitting from Asteroid 3-5-1 in Oort Cloud Sector 9 — Pulsar Barycentric Time (PST), 8-bay interactive 3D/2D companion web consoles, and 2560×1440 QHD broadcast episodes.",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.com/_static/logo.png",
+      "image": "https://phiarchitect.com/_static/medallions/gor-9.svg",
+      "image_alt": "GOR-9 • Galactic Outpost Radio"
+    },
+    "projects/holonica": {
+      "id": "projects/holonica",
+      "docname": "projects/holonica",
+      "type": "project",
+      "title": "Holonica",
+      "url": "https://phiarchitect.com/projects/holonica.html",
+      "subtitle": "Experimental living architecture — “bodies living in bodies”",
+      "kicker": "phi ARCHITECT • phiarchitect.com",
+      "hero_kicker": "Theoretical Anchor • phiarchitect/holonica",
+      "description": "Explores buildings from first principles as homeostatic organisms — Arthur Koestler’s Janus-faced holons, seven coupled physiological organ systems, straightedge-and-compass unfolding, and a living-systems lexicon.",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.com/_static/logo.png",
+      "image": "https://phiarchitect.com/_static/medallions/holonica.svg",
+      "image_alt": "Holonica"
+    },
+    "projects/index": {
+      "id": "projects/index",
+      "docname": "projects/index",
+      "type": "article",
+      "title": "Projects",
+      "url": "https://phiarchitect.com/projects/",
+      "kicker": "phi ARCHITECT • phiarchitect.com",
+      "description": "Active projects within the phiarchitect studio organization — fabrica, holonica, orders, Mount Angel Abbey Library, and GOR-9 — each represented by its own compass-and-straightedge medallion.",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.com/_static/logo.png",
+      "image": "https://phiarchitect.com/_static/medallions/fabrica.svg",
+      "image_alt": "Fabrica Medallion — Framing Square, 90-Degree Cellular Lattice & 3-4-5 Proof",
       "labels": [
         "projects"
       ]
+    },
+    "projects/mount-angel": {
+      "id": "projects/mount-angel",
+      "docname": "projects/mount-angel",
+      "type": "project",
+      "title": "Mount Angel Abbey Library",
+      "url": "https://phiarchitect.com/projects/mount-angel.html",
+      "subtitle": "Alvar Aalto’s Mount Angel Abbey Library (1970)",
+      "kicker": "phi ARCHITECT • phiarchitect.com",
+      "hero_kicker": "Digital 3D Reconstruction • phiarchitect/mount_angel",
+      "description": "Watertight 10-layer IngeTrazo 3D reconstruction built from Aalto’s 47 original drawing sheets — with an interactive WebGL2 explorer, photo-vs-model comparisons, custom Aalto furniture, blueprints, and printable visitor guides.",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.com/_static/logo.png",
+      "image": "https://phiarchitect.com/_static/medallions/mount-angel.svg",
+      "image_alt": "Mount Angel Abbey Library"
+    },
+    "projects/orders": {
+      "id": "projects/orders",
+      "docname": "projects/orders",
+      "type": "project",
+      "title": "Architectural Orders",
+      "url": "https://phiarchitect.com/projects/orders.html",
+      "subtitle": "Classical canons, measured drawing plates & building classifications",
+      "kicker": "phi ARCHITECT • phiarchitect.com",
+      "hero_kicker": "Canonical Orders & Parametric Engine • phiarchitect/orders",
+      "description": "22 foundational architectural treatises and standards (Vitruvius, Vignola 1562, Palladio, Perrault, Gibbs, Durand, Alexander, Brand), 29 drawing plates, an exact-rational Vignola Five Orders engine, and unified building crosswalks.",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.com/_static/logo.png",
+      "image": "https://phiarchitect.com/_static/medallions/orders.svg",
+      "image_alt": "Architectural Orders"
     }
   },
   "labels": {
     "about": "about",
-    "orgs": "orgs",
-    "projects": "projects"
+    "orgs": "orgs/index",
+    "projects": "projects/index"
   }
 }
