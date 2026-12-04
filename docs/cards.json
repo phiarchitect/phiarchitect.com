@@ -18,7 +18,7 @@
       "title": "About",
       "url": "https://phiarchitect.com/about.html",
       "kicker": "phi ARCHITECT • phiarchitect.com",
-      "description": "About phi ARCHITECT — practicing architecture as order across built space, symbolic geometry, 3D CAD/BIM, publishing tools, and music.",
+      "description": "About phi ARCHITECT — practicing architecture as order across GEOMETOR, PHOTON platform, built space, 3D CAD/BIM, and music.",
       "description_source": "meta",
       "emblem": "https://phiarchitect.com/_static/logo.png",
       "image": "https://phiarchitect.com/_static/phi-headshot-sqr.jpg",
@@ -34,7 +34,7 @@
       "title": "Connect",
       "url": "https://phiarchitect.com/connect.html",
       "kicker": "phi ARCHITECT • phiarchitect.com",
-      "description": "Connect with phi ARCHITECT across GitHub, YouTube, X, LinkedIn, and sister web portals.",
+      "description": "Connect with phi ARCHITECT across GEOMETOR, PHOTON platform, GitHub, YouTube, X, and LinkedIn.",
       "description_source": "meta",
       "emblem": "https://phiarchitect.com/_static/logo.png",
       "image_alt": "Connect"
@@ -46,56 +46,11 @@
       "title": "phi ARCHITECT",
       "url": "https://phiarchitect.com/",
       "kicker": "phi ARCHITECT • phiarchitect.com",
-      "description": "Central portal of phi ARCHITECT — grounded AI architecture (fabrica), living architecture (holonica), classical architectural orders, Mount Angel Abbey Library, GOR-9, and four open-source organizations.",
+      "description": "Central portal of phi ARCHITECT — led by GEOMETOR (exploring the architecture of all that is) and PHOTON platform, alongside the phi ARCHITECT studio, phi-WORKS, HARMONIC resonance, and the Studio Log.",
       "description_source": "meta",
       "emblem": "https://phiarchitect.com/_static/logo.png",
       "image": "https://phiarchitect.com/_static/phi-headshot-sqr.jpg",
       "image_alt": "phi ARCHITECT portrait"
-    },
-    "log/22.356-160717": {
-      "id": "log/22.356-160717",
-      "docname": "log/22.356-160717",
-      "type": "log",
-      "title": "Welcome to phiarchitect.com",
-      "url": "https://phiarchitect.com/log/22.356-160717.html",
-      "kicker": "phi ARCHITECT • phiarchitect.com",
-      "description": "Initial launch placeholder entry for phiarchitect.com.",
-      "description_source": "meta",
-      "emblem": "https://phiarchitect.com/_static/logo.png",
-      "image_alt": "Welcome to phiarchitect.com",
-      "facets": {
-        "author": "phi ARCHITECT",
-        "date": "22.356-160717",
-        "tags": [
-          "launch"
-        ],
-        "categories": [
-          "status"
-        ]
-      }
-    },
-    "log/24.123-194054/index": {
-      "id": "log/24.123-194054/index",
-      "docname": "log/24.123-194054/index",
-      "type": "log",
-      "title": "Test Log Entries",
-      "url": "https://phiarchitect.com/log/24.123-194054/",
-      "kicker": "phi ARCHITECT • phiarchitect.com",
-      "description": "Early visual log test entry with image rendering on phiarchitect.com.",
-      "description_source": "meta",
-      "emblem": "https://phiarchitect.com/_static/logo.png",
-      "image": "https://phiarchitect.com/_images/dots.png",
-      "image_alt": "Test pattern image",
-      "facets": {
-        "author": "phi ARCHITECT",
-        "date": "24.123-194054",
-        "tags": [
-          "log"
-        ],
-        "categories": [
-          "status"
-        ]
-      }
     },
     "log/26.337-163000/index": {
       "id": "log/26.337-163000/index",
@@ -124,17 +79,46 @@
         ]
       }
     },
-    "logs": {
-      "id": "logs",
-      "docname": "logs",
-      "type": "article",
-      "title": "Log",
-      "url": "https://phiarchitect.com/logs.html",
+    "log/26.338-031500/index": {
+      "id": "log/26.338-031500/index",
+      "docname": "log/26.338-031500/index",
+      "type": "log",
+      "title": "Five Peer Organizations, Timber Tectonics 2026 & Opening the Studio Log",
+      "url": "https://phiarchitect.com/log/26.338-031500/",
       "kicker": "phi ARCHITECT • phiarchitect.com",
-      "description": "Chronological log and milestones of phi ARCHITECT.",
+      "description": "Reframing phiarchitect.com and the GitHub profile around five peer organizations led by GEOMETOR and PHOTON, capturing Fabrica’s first real-world Timber Tectonics 2026 CNC experiment, and opening the ongoing Studio Log.",
       "description_source": "meta",
       "emblem": "https://phiarchitect.com/_static/logo.png",
-      "image_alt": "Log"
+      "image_alt": "Five Peer Organizations, Timber Tectonics 2026 & Opening the Studio Log",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.338-031500",
+        "tags": [
+          "geometor",
+          "photon",
+          "phiarchitect",
+          "fabrica",
+          "timber-tectonics-2026",
+          "logging"
+        ],
+        "categories": [
+          "chronicle",
+          "architecture",
+          "organizations"
+        ]
+      }
+    },
+    "log/index": {
+      "id": "log/index",
+      "docname": "log/index",
+      "type": "article",
+      "title": "Studio Log",
+      "url": "https://phiarchitect.com/log/",
+      "kicker": "phi ARCHITECT • phiarchitect.com",
+      "description": "Chronological Studio Log of phi ARCHITECT — tracking milestones, experiments, and releases across GEOMETOR, PHOTON platform, phiarchitect, phi-WORKS, and HARMONIC resonance.",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.com/_static/logo.png",
+      "image_alt": "Studio Log"
     },
     "mission/index": {
       "id": "mission/index",
@@ -143,7 +127,7 @@
       "title": "Mission",
       "url": "https://phiarchitect.com/mission/",
       "kicker": "phi ARCHITECT • phiarchitect.com",
-      "description": "Architectural ethos of phi ARCHITECT — uniting structure, logic, and style across classical orders, grounded AI craft, living systems, and exact geometry.",
+      "description": "Mission of phi ARCHITECT — exploring the architecture of all that is through GEOMETOR, PHOTON platform, phi ARCHITECT, phi-WORKS, and HARMONIC resonance.",
       "description_source": "meta",
       "emblem": "https://phiarchitect.com/_static/logo.png",
       "image_alt": "Mission"
@@ -155,7 +139,7 @@
       "title": "Organizations",
       "url": "https://phiarchitect.com/orgs.html",
       "kicker": "phi ARCHITECT • phiarchitect.com",
-      "description": "The four GitHub organizations founded by phi ARCHITECT — GEOMETOR, PHOTON platform, phi-WORKS, and HARMONIC resonance.",
+      "description": "The five peer GitHub organizations and studios of phi ARCHITECT — GEOMETOR, PHOTON platform, phi ARCHITECT, phi-WORKS, and HARMONIC resonance.",
       "description_source": "meta",
       "emblem": "https://phiarchitect.com/_static/logo.png",
       "image_alt": "Organizations",
@@ -170,7 +154,7 @@
       "title": "Projects",
       "url": "https://phiarchitect.com/projects.html",
       "kicker": "phi ARCHITECT • phiarchitect.com",
-      "description": "Active architectural anchors, canonical orders, 3D reconstructions, broadcast worlds, and studies under phiarchitect.",
+      "description": "Active projects within the phiarchitect studio organization — fabrica, holonica, orders, Mount Angel Abbey Library, GOR-9, and the cross-org Orders Network.",
       "description_source": "meta",
       "emblem": "https://phiarchitect.com/_static/logo.png",
       "image_alt": "Projects",

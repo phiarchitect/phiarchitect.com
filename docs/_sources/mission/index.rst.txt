@@ -1,7 +1,7 @@
 :navigation: header
 :order: 1
 :nav_title: Mission
-:description: Architectural ethos of phi ARCHITECT — uniting structure, logic, and style across classical orders, grounded AI craft, living systems, and exact geometry.
+:description: Mission of phi ARCHITECT — exploring the architecture of all that is through GEOMETOR, PHOTON platform, phi ARCHITECT, phi-WORKS, and HARMONIC resonance.
 
 =======
 Mission
@@ -9,29 +9,28 @@ Mission
 
 .. rubric:: Architecture Is Order — Structure • Logic • Style
 
-**phi ARCHITECT** is an independent design, engineering, and research practice grounded in a single conviction: **architecture is order**. Whether shaping a physical building, reconstructing a modernist library from archival drawings, proving a geometric theorem in exact symbolic algebra, curating a Digital Scriptorium codex, or composing a musical groove, durable work emerges where **structure**, **logic**, and **style** reinforce one another.
+**phi ARCHITECT** is an open-source research, design, and engineering practice grounded in a single conviction: **architecture is order**. Whether uncovering exact geometric necessity on an unmarked plane, building publishing and augmentation tools for structured knowledge, designing physical buildings and CNC timber kits, or studying harmonic resonance in music, durable work emerges where **structure**, **logic**, and **style** reinforce one another.
 
-Fabrica et Ratiocinatio
------------------------
+Two Foundational Pillars: GEOMETOR & PHOTON
+-------------------------------------------
 
-Vitruvius opened *De Architectura* by observing that architectural mastery requires two inseparable roots: *fabrica* (continuous, grounded material craft) and *ratiocinatio* (reasoned proportion, theory, and language). Modern tools often sever them — trapping practical builders in fragmented CAD layers while leaving theorists disconnected from real materials, codes, and quantities.
+At the heart of this mission sit two interlocking endeavors that inform everything else:
 
-Our personal studio bridges both sides explicitly through a permanent three-part anchor:
+1. **GEOMETOR** (*Exploring the Architecture of All That Is* — `geometor.com <https://geometor.com>`_) — Geometry is humanity's most concise language for documenting nature, proportion, and deductive truth. Beginning from two points in an empty field, **GEOMETOR** recasts 2,400 years of classical treatises, projective and rational geometry, living phyllotaxis, and machine reasoning into **100% exact symbolic algebra** (``SymPy``) and multi-track Digital Scriptorium Book Codices.
+2. **PHOTON platform** (*Gathering, Curating, Publishing & Broadcasting Knowledge* — `photon-platform.github.io <https://photon-platform.github.io>`_) — Ideas endure when their tools keep them inspectable, linked, and shareable. Inspired by Douglas C. Engelbart's *Augmenting Human Intellect* and Ted Nelson's hypertext vision, **PHOTON** supplies the shared infrastructure (``publish``, ``clerk``, ``studio``, ``capture``, ``formulator``) that compiles every site, Book Codex, chronological studio log, and QHD visual broadcast across all five organizations.
 
-1. **Grounded Practice** (`phiarchitect/fabrica <https://phiarchitect.github.io/fabrica/>`_) — Translates Douglas Engelbart's 1962 *Augmented Architect Workshop* into repeatable workflows for real construction trades, building codes, watertight **IngeTrazo** BIM/IFC models, and **FreeCAD / Maker** fabrication.
-2. **Speculative Living Systems** (`phiarchitect/holonica <https://phiarchitect.github.io/holonica/>`_) — Investigates buildings from first principles as homeostatic organisms (*"bodies living in bodies"*), uniting Arthur Koestler's holons, seven physiological organ systems, and straightedge-and-compass algorithmic unfolding.
-3. **Canonical Orders** (`phiarchitect/orders <https://phiarchitect.github.io/orders/>`_) — Encodes two millennia of architectural treatises (Vitruvius, Vignola, Palladio, Perrault, Gibbs, Durand) and modern building classifications (SfB, MasterFormat, UniFormat, OmniClass, IFC, LCC) as inspectable archival plates and exact-rational Python engines.
+Five Peer Organizations, One Architecture
+-----------------------------------------
 
-Building the Language (Engelbart's C-Activity)
-----------------------------------------------
+Around **GEOMETOR** and **PHOTON**, the work spans five peer organizations — with ``phiarchitect`` itself operating as a dedicated architectural studio alongside physical fabrication and music:
 
-Every completed project — from the digital 3D reconstruction of Alvar Aalto's **Mount Angel Abbey Library** to the deep-space broadcast systems of **GOR-9** — feeds back into our permanent anchors:
+- **GEOMETOR** — Exact symbolic geometry, Digital Scriptorium editions, mathematical catalogs, living morphogenesis, and neuro-symbolic reasoning.
+- **PHOTON platform** — Publishing, situational awareness, media production, hypertext pioneer archives, and library/information orders.
+- **phi ARCHITECT** — Built and speculative architecture: grounded craft (`fabrica <https://phiarchitect.github.io/fabrica/>`_), living-systems theory (`holonica <https://phiarchitect.github.io/holonica/>`_), classical architectural orders (`orders <https://phiarchitect.github.io/orders/>`_), measured 3D reconstructions (`mount_angel <https://phiarchitect.github.io/mount_angel/>`_), and broadcast worlds (`GOR-9 <https://phiarchitect.github.io/GOR-9/>`_).
+- **phi-WORKS** — Physical design, offline 3D CAD/BIM (**IngeTrazo**), parametric FreeCAD fabrication (**Maker**), workshop engineering orders, and habitat operations.
+- **HARMONIC resonance** — Multitrack groove study (``groove``), chord markup (``chordulator``), MIDI tools, chant studies, and harmonic/tuning orders.
 
-- **Instrumental discoveries** (registration workflows, hermeticity gates, locked camera suites, parametric takeoffs) compound into **Fabrica**.
-- **Theoretical discoveries** (systems vocabulary, holarchic composition rules, exact geometric seeds) compound into **Holonica**.
-- **Shared canons** compound across all five organizations through the **Orders Protocol v1.0** network (``phiarchitect``, ``geometor``, ``photon-platform``, ``phi-WORKS``, and ``harmonic-resonance``).
+Compounding Craft & Continuous Logging
+--------------------------------------
 
-Open Craft
-----------
-
-Every tool, treatise archive, parametric engine, and reconstruction is developed openly on Linux using Python, ``SymPy``, **IngeTrazo**, **FreeCAD**, and the **PHOTON Platform** so that both the finished works and the methods behind them remain transparent, reproducible, and shareable.
+Following Vitruvius's *fabrica et ratiocinatio* and Engelbart's **C-Activity** discipline, every project feeds its lessons back into our shared anchors, executable ``orders`` canons, and chronological :doc:`Studio Log <../log/index>`. Everything is developed openly on Linux using Python 3.13, ``SymPy``, **IngeTrazo**, **FreeCAD**, and the **PHOTON Platform**.
