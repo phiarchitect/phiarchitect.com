@@ -108,6 +108,46 @@
         ]
       }
     },
+    "log/26.338-033000/index": {
+      "id": "log/26.338-033000/index",
+      "docname": "log/26.338-033000/index",
+      "type": "log",
+      "title": "Launching the Five-Org Orders Constellation (Orders Protocol v1.0 · v0.1.0)",
+      "url": "https://phiarchitect.com/log/26.338-033000/",
+      "kicker": "phi ARCHITECT • phiarchitect.com",
+      "description": "Launching and publishing the complete Five-Org Orders Constellation (v0.1.0) across phiarchitect, photon-platform, geometor, harmonic-resonance, and phi-WORKS — 96 classic works, 104 targeted drawing plates, 5 exact parametric engines…",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.com/_static/logo.png",
+      "image": "https://phiarchitect.com/_images/vignola_five_orders.svg",
+      "image_alt": "Launching the Five-Org Orders Constellation (Orders Protocol v1.0 · v0.1.0)",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.338-033000",
+        "tags": [
+          "orders",
+          "orders-protocol",
+          "vignola",
+          "lcc",
+          "mountangel",
+          "dewey",
+          "ranganathan",
+          "geometor",
+          "tonnetz",
+          "phi-works",
+          "photon",
+          "harmonic-resonance"
+        ],
+        "categories": [
+          "chronicle",
+          "orders",
+          "architecture",
+          "information",
+          "geometry",
+          "music",
+          "fabrication"
+        ]
+      }
+    },
     "log/index": {
       "id": "log/index",
       "docname": "log/index",
@@ -118,7 +158,8 @@
       "description": "Chronological Studio Log of phi ARCHITECT — tracking milestones, experiments, and releases across GEOMETOR, PHOTON platform, phiarchitect, phi-WORKS, and HARMONIC resonance.",
       "description_source": "meta",
       "emblem": "https://phiarchitect.com/_static/logo.png",
-      "image_alt": "Studio Log"
+      "image": "https://phiarchitect.com/_images/vignola_five_orders.svg",
+      "image_alt": "Vignola 1562 Five Classical Orders Parametric Elevation"
     },
     "mission/index": {
       "id": "mission/index",
