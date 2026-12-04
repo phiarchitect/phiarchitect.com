@@ -1,5 +1,9 @@
 :type: org
 :order: 5
+:kinds: Studio
+:topics: Music, Tuning, Groove
+:site_url: https://harmonic-resonance.github.io
+:github_url: https://github.com/harmonic-resonance
 :kicker: Organization • Musicology, Tuning & Groove
 :subtitle: Code for good vibrations
 :card_image: _static/logos/harmonic-resonance.svg

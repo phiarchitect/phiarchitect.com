@@ -1,5 +1,9 @@
 :type: project
 :order: 3
+:kinds: Canons
+:topics: Architecture, Classification, Geometry
+:site_url: https://phiarchitect.github.io/orders/
+:github_url: https://github.com/phiarchitect/orders
 :kicker: Canonical Orders & Parametric Engine • phiarchitect/orders
 :subtitle: Classical canons, measured drawing plates & building classifications
 :card_image: _static/medallions/orders.svg

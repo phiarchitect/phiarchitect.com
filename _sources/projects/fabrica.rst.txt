@@ -1,5 +1,9 @@
 :type: project
 :order: 1
+:kinds: Anchors
+:topics: Architecture, BIM / CAD, CNC Timber
+:site_url: https://phiarchitect.github.io/fabrica/
+:github_url: https://github.com/phiarchitect/fabrica
 :kicker: Instrumental Anchor • phiarchitect/fabrica
 :subtitle: Grounded AI-augmented architectural practice
 :card_image: _static/medallions/fabrica.svg

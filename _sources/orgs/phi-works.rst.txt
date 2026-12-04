@@ -1,5 +1,8 @@
 :type: org
 :order: 4
+:kinds: Studio
+:topics: BIM / CAD, Fabrication, Habitat
+:github_url: https://github.com/phi-WORKS
 :kicker: Organization • 3D CAD/BIM & Physical Fabrication
 :subtitle: Physical design, 3D CAD/BIM, DIY fabrication, and habitat operations
 :card_image: _static/logos/phi-works.svg
