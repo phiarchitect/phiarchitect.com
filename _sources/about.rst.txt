@@ -1,7 +1,7 @@
 :navigation: footer
 :order: 10
 :nav_title: About
-:description: About phi ARCHITECT — practicing architecture as order across built space, symbolic geometry, 3D CAD/BIM, publishing tools, and music.
+:description: About phi ARCHITECT — practicing architecture as order across GEOMETOR, PHOTON platform, built space, 3D CAD/BIM, and music.
 
 .. _about:
 
@@ -20,7 +20,7 @@ I have always been deeply interested in architecture and have had the privilege 
 
 **Architecture is order.**
 
-That principle runs continuously through everything gathered here — whether drafting and reconstructing physical buildings (`Mount Angel Abbey Library <https://phiarchitect.github.io/mount_angel/>`_, `Fabrica <https://phiarchitect.github.io/fabrica/>`_, `IngeTrazo <https://github.com/phi-WORKS/ingetrazo>`_), exploring living-systems design from first principles (`Holonica <https://phiarchitect.github.io/holonica/>`_), encoding classical canons and classifications (`Orders <https://phiarchitect.github.io/orders/>`_), proving exact geometric constructions (`GEOMETOR <https://geometor.com>`_), building knowledge publishing systems (`PHOTON platform <https://photon-platform.github.io>`_), studying multitrack rhythm and tuning (`HARMONIC resonance <https://harmonic-resonance.github.io>`_), or imagining deep-space radio worlds (`GOR-9 <https://phiarchitect.github.io/GOR-9/>`_).
+That conviction unites all five organizations gathered here — beginning with **GEOMETOR** (*exploring the architecture of all that is* in exact symbolic geometry and classical Digital Scriptorium editions) and the **PHOTON platform** (tools for gathering, curating, publishing, and broadcasting knowledge), and extending through the ``phiarchitect`` studio (`Fabrica <https://phiarchitect.github.io/fabrica/>`_, `Holonica <https://phiarchitect.github.io/holonica/>`_, `Orders <https://phiarchitect.github.io/orders/>`_, `Mount Angel Abbey Library <https://phiarchitect.github.io/mount_angel/>`_, `GOR-9 <https://phiarchitect.github.io/GOR-9/>`_), **phi-WORKS** (`IngeTrazo <https://github.com/phi-WORKS/ingetrazo>`_, `Maker <https://github.com/phi-WORKS/maker>`_), and **HARMONIC resonance** (`groove <https://github.com/harmonic-resonance/groove>`_, `chordulator <https://github.com/harmonic-resonance/chordulator>`_).
 
 Workshop Stack
 --------------

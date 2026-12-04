@@ -1,7 +1,7 @@
 :navigation: header
-:order: 2
+:order: 3
 :nav_title: Projects
-:description: Active architectural anchors, canonical orders, 3D reconstructions, broadcast worlds, and studies under phiarchitect.
+:description: Active projects within the phiarchitect studio organization — fabrica, holonica, orders, Mount Angel Abbey Library, GOR-9, and the cross-org Orders Network.
 
 .. _projects:
 
@@ -9,9 +9,9 @@
 Projects
 ========
 
-.. rubric:: Anchors, Canonical Orders, Reconstructions & Broadcast Worlds
+.. rubric:: Inside the ``phiarchitect`` Studio Organization & Cross-Org Orders Network
 
-Repositories directly under `github.com/phiarchitect <https://github.com/phiarchitect>`_ anchor our architectural practice, preserve landmark works in executable 3D models, and explore speculative design and storytelling.
+While **GEOMETOR**, **PHOTON platform**, **phi-WORKS**, and **HARMONIC resonance** each maintain their own dedicated portals and repositories (see :doc:`orgs`), the ``phiarchitect`` organization houses our architectural anchors, measured 3D reconstructions, broadcast worlds, and personal infrastructure.
 
 I. Theoretical & Instrumental Anchors
 -------------------------------------
@@ -22,7 +22,7 @@ I. Theoretical & Instrumental Anchors
 
       **Fabrica** — *Instrumental Anchor*
 
-      Grounded AI-augmented architectural workshop combining Engelbart's *Augmented Architect* clerk roles, construction trade divisions, code requirements, watertight **IngeTrazo** BIM/IFC assemblies, **FreeCAD / Maker** fabrication, and a distilled **Project Lessons Ledger**.
+      Grounded AI-augmented architectural workshop combining Engelbart's *Augmented Architect* clerk roles, construction trade divisions, code requirements, watertight **IngeTrazo** BIM/IFC assemblies, **FreeCAD / Maker** fabrication, CNC timber tectonics (*Timber Tectonics 2026*: 92%-yield 90° cellular & phyllotactic kits), and a distilled **Project Lessons Ledger**.
 
       `Docs <https://phiarchitect.github.io/fabrica/>`_ · `Lessons Ledger <https://phiarchitect.github.io/fabrica/lessons/>`_ · `GitHub <https://github.com/phiarchitect/fabrica>`_
 
@@ -68,7 +68,7 @@ GOR-9 • Galactic Outpost Radio *(14,285.7 kHz USB)*
 III. The Five-Org ``orders`` Network
 ------------------------------------
 
-Across all five workspaces, sibling ``orders`` repositories share **Orders Protocol v1.0** — pairing rights-aware archival plate capture with exact-rational Python models:
+Across all five peer organizations, sibling ``orders`` repositories share **Orders Protocol v1.0** — pairing rights-aware archival plate capture with exact-rational Python models:
 
 .. list-table::
    :header-rows: 1
@@ -77,15 +77,15 @@ Across all five workspaces, sibling ``orders`` repositories share **Orders Proto
    * - Repository
      - Domain
      - Primary Canons & Parametric Engines
-   * - `phiarchitect/orders <https://phiarchitect.github.io/orders/>`_
-     - Architecture
-     - Vignola 1562 Five Orders engine, Vitruvius–Durand canons, UniFormat / MasterFormat / CI-SfB / OmniClass / IFC / LCC crosswalk.
    * - `geometor/orders <https://geometor.github.io/orders/>`_
      - Geometry
      - Straightedge-and-compass Dynamic Symmetry ladder (``1 → √2 → √3 → √5 → φ``), metallic means, Schläfli polyhedra, Klein *Erlanger Programm*.
    * - `photon-platform/orders <https://photon-platform.github.io/orders/>`_
      - Information & Libraries
      - Library of Congress Classification (linked to Mount Angel Abbey Library), Dewey 1876, Otlet/UDC, Ranganathan PMEST, W3C SKOS.
+   * - `phiarchitect/orders <https://phiarchitect.github.io/orders/>`_
+     - Architecture
+     - Vignola 1562 Five Orders engine, Vitruvius–Durand canons, UniFormat / MasterFormat / CI-SfB / OmniClass / IFC / LCC crosswalk.
    * - `phi-WORKS/orders <https://phi-WORKS.github.io/orders/>`_
      - Fabrication & Habitat
      - Joinery treatises (Roubo, Moxon, *Kigumi*), ISO 3 Renard numbers, ISO metric threads & fits, NIST PS 20 lumber, Reuleaux kinematics, Yeomans Scale of Permanence.
@@ -93,9 +93,9 @@ Across all five workspaces, sibling ``orders`` repositories share **Orders Proto
      - Music & Tuning
      - Pythagorean & Ptolemaic scales, Euler 5-limit *Tonnetz* & *Gradus Suavitatis*, Gregorian *Octoechos*, Fux counterpoint, Hornbostel–Sachs, Euclidean grooves.
 
-IV. Personal Web & Studies
---------------------------
+IV. Portal & Personal Archives
+------------------------------
 
-- `phiarchitect.com <https://github.com/phiarchitect/phiarchitect.com>`_ — This portal website, compiled with `photon-platform/publish <https://github.com/photon-platform/publish>`_.
-- `phiarchitect (GitHub Profile) <https://github.com/phiarchitect/phiarchitect>`_ — Profile index across personal works and sister organizations.
+- `phiarchitect.com <https://github.com/phiarchitect/phiarchitect.com>`_ — This portal website and :doc:`Studio Log <log/index>`, compiled with `photon-platform/publish <https://github.com/photon-platform/publish>`_.
+- `phiarchitect (GitHub Profile) <https://github.com/phiarchitect/phiarchitect>`_ — Top-level profile index spanning all five organizations.
 - **Personal Archives** — Technical studies, experiments, and reference manuals (``notes``, ``silver``).
