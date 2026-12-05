@@ -15,6 +15,7 @@ Outputs:
 
 from __future__ import annotations
 
+import html
 import math
 from pathlib import Path
 from typing import Any
@@ -181,7 +182,8 @@ def render_medallion_coin_svg(
     scaf = "var(--med-scaf, #46566c)"
     gold = "var(--med-gold, #d4af37)"
 
-    aria = f' role="img" aria-label="{label}"' if label else ""
+    escaped_label = html.escape(label, quote=True) if label else ""
+    aria = f' role="img" aria-label="{escaped_label}"' if escaped_label else ""
     out = [
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-100 -108 200 200" '
         f'width="512" height="512" class="euclid-graphic medallion-coin"{aria}>',
