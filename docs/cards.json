@@ -180,6 +180,37 @@
         ]
       }
     },
+    "log/26.339-101500/index": {
+      "id": "log/26.339-101500/index",
+      "docname": "log/26.339-101500/index",
+      "type": "log",
+      "title": "Five-Org Storefront Alignment, phi-WORKS Launch & Medallion Rollout",
+      "url": "https://phiarchitect.com/log/26.339-101500/",
+      "kicker": "phi ARCHITECT • phiarchitect.com",
+      "description": "Completing unified Foundation directory-card portals and GitHub organization profiles across all five peer organizations, launching phi-works.github.io, integrating geometor/orders, and rolling bespoke medallions into holonica and GOR-9.",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.com/_static/logo.png",
+      "image_alt": "Five-Org Storefront Alignment, phi-WORKS Launch & Medallion Rollout",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.339-101500",
+        "tags": [
+          "phi-works",
+          "photon",
+          "harmonic-resonance",
+          "geometor",
+          "holonica",
+          "gor-9",
+          "medallions",
+          "foundation"
+        ],
+        "categories": [
+          "chronicle",
+          "portal",
+          "branding"
+        ]
+      }
+    },
     "log/index": {
       "id": "log/index",
       "docname": "log/index",
@@ -284,12 +315,13 @@
       "subtitle": "Physical design, 3D CAD/BIM, DIY fabrication, and habitat operations",
       "kicker": "phi ARCHITECT • phiarchitect.com",
       "hero_kicker": "Organization • 3D CAD/BIM & Physical Fabrication",
-      "description": "Bridging digital design and the material world — home of IngeTrazo (offline 3D architectural/BIM modeller), Maker (parametric FreeCAD fabrication), fabrication & habitat orders, and property/greenhouse operations apps.",
+      "description": "Bridging digital design and the material world — parametric FreeCAD 1.1 fabrication (maker), workshop & habitat orders, upstream IngeTrazo 3D BIM workflows, and internal property/greenhouse operations apps.",
       "description_source": "meta",
       "emblem": "https://phiarchitect.com/_static/logo.png",
       "image": "https://phiarchitect.com/_static/logos/phi-works.svg",
       "image_alt": "phi-WORKS",
       "facets": {
+        "site_url": "https://phi-works.github.io",
         "github_url": "https://github.com/phi-WORKS",
         "kinds": [
           "Studio"
