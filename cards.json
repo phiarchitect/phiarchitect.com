@@ -249,6 +249,42 @@
         ]
       }
     },
+    "log/26.341-070600/index": {
+      "id": "log/26.341-070600/index",
+      "docname": "log/26.341-070600/index",
+      "type": "log",
+      "title": "Wave 1B — Capturing Vitruvius (De Architectura) & Mount Angel LCC Schedules",
+      "url": "https://phiarchitect.com/log/26.341-070600/",
+      "kicker": "phi ARCHITECT • phiarchitect.com",
+      "description": "Wave 1B of Famous Orders capture goes live — Marcus Vitruvius Pollio’s De Architectura (Books I, III & IV) with Andrea Palladio’s 1567 Venetian frontispiece, Morgan & Warren’s 1914 plates, and watertight 3D temple porticos, plus the…",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.com/_static/logo.png",
+      "image": "https://phiarchitect.com/_images/vitruvius_doric_temple.svg",
+      "image_alt": "Wave 1B — Capturing Vitruvius (De Architectura) & Mount Angel LCC Schedules",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.341-070600",
+        "tags": [
+          "orders",
+          "vitruvius",
+          "palladio",
+          "lcc",
+          "mountangel",
+          "aalto",
+          "ingetrazo",
+          "freecad",
+          "scriptorium",
+          "publish"
+        ],
+        "categories": [
+          "chronicle",
+          "orders",
+          "architecture",
+          "information",
+          "library"
+        ]
+      }
+    },
     "log/index": {
       "id": "log/index",
       "docname": "log/index",

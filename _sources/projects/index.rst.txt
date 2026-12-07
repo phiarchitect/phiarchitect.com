@@ -20,33 +20,24 @@ While **GEOMETOR**, **PHOTON platform**, **phi-WORKS**, and **HARMONIC resonance
 
 ----
 
-The Five-Org ``orders`` Network
--------------------------------
+Cross-Org Orders Constellation
+------------------------------
 
-Across all five peer organizations, sibling ``orders`` repositories share **Orders Protocol v1.0** — pairing rights-aware archival plate capture with exact-rational Python models:
+Alongside :doc:`Architectural Orders <orders>`, four sibling ``orders`` portals extend the same proportional and taxonomic framework across our peer organizations:
 
-.. list-table::
-   :header-rows: 1
-   :widths: 22 24 54
+.. container:: spec-list
 
-   * - Repository
-     - Domain
-     - Primary Canons & Parametric Engines
-   * - `geometor/orders <https://geometor.github.io/orders/>`_
-     - Geometry
-     - Straightedge-and-compass Dynamic Symmetry ladder (``1 → √2 → √3 → √5 → φ``), metallic means, Schläfli polyhedra, Klein *Erlanger Programm*.
-   * - `photon-platform/orders <https://photon-platform.github.io/orders/>`_
-     - Information & Libraries
-     - Library of Congress Classification (linked to Mount Angel Abbey Library), Dewey 1876, Otlet/UDC, Ranganathan PMEST, W3C SKOS.
-   * - `phiarchitect/orders <https://phiarchitect.github.io/orders/>`_
-     - Architecture
-     - Vignola 1562 Five Orders engine, Vitruvius–Durand canons, UniFormat / MasterFormat / CI-SfB / OmniClass / IFC / LCC crosswalk.
-   * - `phi-WORKS/orders <https://phi-WORKS.github.io/orders/>`_
-     - Fabrication & Habitat
-     - Joinery treatises (Roubo, Moxon, *Kigumi*), ISO 3 Renard numbers, ISO metric threads & fits, NIST PS 20 lumber, Reuleaux kinematics, Yeomans Scale of Permanence.
-   * - `harmonic-resonance/orders <https://harmonic-resonance.github.io/orders/>`_
-     - Music & Tuning
-     - Pythagorean & Ptolemaic scales, Euler 5-limit *Tonnetz* & *Gradus Suavitatis*, Gregorian *Octoechos*, Fux counterpoint, Hornbostel–Sachs, Euclidean grooves.
+   **Geometry (`geometor/orders <https://geometor.github.io/orders/>`_)**
+      Straightedge-and-compass Dynamic Symmetry ladder (``1 → √2 → √3 → √5 → φ``), metallic means, Schläfli polyhedra, and Klein's *Erlanger Programm*.
+
+   **Information & Libraries (`photon-platform/orders <https://photon-platform.github.io/orders/>`_)**
+      Library of Congress Classification (linked to Mount Angel Abbey Library), Dewey 1876, Otlet/UDC, Ranganathan PMEST, and W3C SKOS.
+
+   **Fabrication & Habitat (`phi-WORKS/orders <https://phi-WORKS.github.io/orders/>`_)**
+      Joinery treatises (Roubo, Moxon, *Kigumi*), ISO 3 Renard numbers, ISO metric threads & fits, NIST PS 20 lumber, Reuleaux kinematics, and Yeomans Scale of Permanence.
+
+   **Music & Tuning (`harmonic-resonance/orders <https://harmonic-resonance.github.io/orders/>`_)**
+      Pythagorean & Ptolemaic scales, Euler 5-limit *Tonnetz* & *Gradus Suavitatis*, Gregorian *Octoechos*, Fux counterpoint, Hornbostel–Sachs, and Euclidean grooves.
 
 Portal & Personal Archives
 --------------------------
