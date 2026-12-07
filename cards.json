@@ -211,6 +211,44 @@
         ]
       }
     },
+    "log/26.341-060000/index": {
+      "id": "log/26.341-060000/index",
+      "docname": "log/26.341-060000/index",
+      "type": "log",
+      "title": "Wave 1A — Capturing Vignola, Dewey, Linnaeus & Mendeleev with Paired Models",
+      "url": "https://phiarchitect.com/log/26.341-060000/",
+      "kicker": "phi ARCHITECT • phiarchitect.com",
+      "description": "Wave 1A of Famous Orders capture goes live — Vignola (1562) 31-plate architectural codex with 2D/3D watertight models, plus Dewey (1876), Linnaeus (1735), and Mendeleev (1869/1871) consolidated as a multi-book Digital Scriptorium hub…",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.com/_static/logo.png",
+      "image": "https://phiarchitect.com/_images/periodic_janet.svg",
+      "image_alt": "Wave 1A — Capturing Vignola, Dewey, Linnaeus & Mendeleev with Paired Models",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.341-060000",
+        "tags": [
+          "orders",
+          "vignola",
+          "dewey",
+          "linnaeus",
+          "mendeleev",
+          "periodic-table",
+          "janet",
+          "ingetrazo",
+          "freecad",
+          "scriptorium",
+          "publish"
+        ],
+        "categories": [
+          "chronicle",
+          "orders",
+          "architecture",
+          "information",
+          "geometry",
+          "science"
+        ]
+      }
+    },
     "log/index": {
       "id": "log/index",
       "docname": "log/index",
