@@ -45,6 +45,18 @@ See :doc:`projects/index` for the searchable project directory and the five-orga
 
 ----
 
+Featured Project Dispatches
+---------------------------
+
+.. collection::
+   :layout: cards
+
+   fabrica:log/26.339-074500/index
+   fabrica:log/26.340-173500/index
+   holonica:log/26.337-112700/index
+
+----
+
 Recent Studio Log
 -----------------
 

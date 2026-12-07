@@ -1,37 +1,39 @@
 :type: project
 :order: 2
+:card_ref: holonica:index
 :kinds: Anchors
 :topics: Living Systems, Architecture, Geometry
 :site_url: https://phiarchitect.github.io/holonica/
 :github_url: https://github.com/phiarchitect/holonica
 :kicker: Theoretical Anchor • phiarchitect/holonica
-:subtitle: Experimental living architecture — "bodies living in bodies"
+:subtitle: Experimental living architecture - bodies living in bodies, unfolded from pure geometry
 :card_image: _static/medallions/holonica.svg
-:description: Explores buildings from first principles as homeostatic organisms — Arthur Koestler's Janus-faced holons, seven coupled physiological organ systems, straightedge-and-compass unfolding, and a living-systems lexicon.
+:description: Theoretical anchor of phi ARCHITECT exploring buildings as homeostatic holonic organisms - seven physiological organ systems unfolded from straightedge-and-compass geometric seeds.
 
 ========
 Holonica
 ========
 
 .. image:: ../_static/medallions/holonica.svg
-   :alt: Holonica Medallion — Seven Physiological Organ Holons & Central Living Cavity
+   :alt: Holonica Medallion - Seven Physiological Organ Holons and Central Living Cavity
    :class: repo-medallion-hero
 
-.. rubric:: Theoretical Anchor — Living Architecture & Systems Language
+.. rubric:: Bodies Living in Bodies. Unfolded from Pure Geometry.
 
-**Holonica** takes seriously the trajectory of buildings evolving toward homeostatic organisms (*"bodies living in bodies"*) — unconstrained by conventional framing schedules, sheet-metal ductwork, or isolated trade silos. Mature breakthroughs graduate from **Holonica** into real-world craft inside sibling :doc:`Fabrica <fabrica>`.
+**Holonica** explores buildings from first principles as homeostatic organisms unconstrained by conventional trade silos - graduating proven systems across the bridge into sibling :doc:`Fabrica <fabrica>`.
 
 Links
 -----
 
-- **Online Documentation**: `phiarchitect.github.io/holonica <https://phiarchitect.github.io/holonica/>`_
-- **Living-Systems Lexicon**: `phiarchitect.github.io/holonica/language/ <https://phiarchitect.github.io/holonica/language/>`_
-- **The Seven Organ Systems**: `phiarchitect.github.io/holonica/anatomy/ <https://phiarchitect.github.io/holonica/anatomy/>`_
+- **Site Home**: `phiarchitect.github.io/holonica <https://phiarchitect.github.io/holonica/>`_
+- **The Seven Organ Systems**: `Physiological Anatomy <https://phiarchitect.github.io/holonica/anatomy/>`_
+- **Living-Systems Lexicon**: `Architectural Language <https://phiarchitect.github.io/holonica/language/>`_
+- **Python Modules**: `AutoAPI Code Reference <https://phiarchitect.github.io/holonica/modules/>`_
 - **GitHub Repository**: `github.com/phiarchitect/holonica <https://github.com/phiarchitect/holonica>`_
 
 Core Pillars
 ------------
 
-- **Seven Coupled Organ Systems**: *Skeleton, Skin, Lungs, Vessels, Metabolism, Nervous System, and Cavities* unfolded together rather than retrofitted into static boxes.
-- **Koestlerian Holarchic Composition**: Every architectural unit is a Janus-faced ``Holon`` maintaining local homeostasis inward while exchanging matter, energy, and telemetry outward across typed ``FlowPort`` boundaries.
-- **Straightedge-and-Compass Unfolding**: Exact rational and symbolic geometric seeds (connecting directly to :doc:`GEOMETOR </orgs/geometor>`) unfold structure, envelope, daylight, and gravity fluid slopes in one unified act.
+- **Seven Coupled Organ Systems** - *Skeleton, Skin, Lungs, Vessels, Metabolism, Nervous System, and Cavities* unfolded together from one geometric seed.
+- **Koestlerian Holarchies** - Janus-faced ``Holon`` assemblies sustaining local homeostasis inward and coupling outward through typed ``FlowPort`` boundaries.
+- **Exact-Rational Unfolding** - Straightedge-and-compass geometric seeds connecting directly to :doc:`GEOMETOR </orgs/geometor>` so structure, daylight, and gravity slopes stay algebraically locked.

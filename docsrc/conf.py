@@ -82,6 +82,12 @@ html_title = site_title
 blog_title = site_title
 html_favicon = "_static/logo.png"
 
+card_sites = {
+    "fabrica": "https://phiarchitect.github.io/fabrica",
+    "holonica": "https://phiarchitect.github.io/holonica",
+    "orders": "https://phiarchitect.github.io/orders",
+}
+
 # Used for canonical URLs and the CNAME file created by sphinx.ext.githubpages
 html_baseurl = "https://phiarchitect.com/"
 html_base_url = "https://phiarchitect.com/"
