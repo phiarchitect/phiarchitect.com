@@ -17,21 +17,21 @@
   <meta property="og:title" content="Mount Angel Abbey Library: Field Survey, Camera-Station Floor Plans &amp; Deep Interior Rebuild — phi ARCHITECT • phi ARCHITECT" />
   <meta property="og:description" content="Organizing 109 November 2026 site-visit photos of Alvar Aalto’s Mount Angel Abbey Library, archiving raw media to Google Drive, plotting all camera stations onto canonical WP #3 floor plans…" />
   <meta property="og:url" content="https://phiarchitect.com/log/26.338-041000/" />
-  <meta property="og:image" content="https://phiarchitect.com/_static/logo.png" />
+  <meta property="og:image" content="https://phiarchitect.com/_static/social/banner.png" />
   <meta property="og:image:type" content="image/png" />
-  <meta property="og:image:width" content="512" />
-  <meta property="og:image:height" content="512" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="640" />
   <meta property="og:image:alt" content="phi ARCHITECT" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Mount Angel Abbey Library: Field Survey, Camera-Station Floor Plans &amp; Deep Interior Rebuild — phi ARCHITECT • phi ARCHITECT" />
   <meta name="twitter:description" content="Organizing 109 November 2026 site-visit photos of Alvar Aalto’s Mount Angel Abbey Library, archiving raw media to Google Drive, plotting all camera stations onto canonical WP #3 floor plans…" />
-  <meta name="twitter:image" content="https://phiarchitect.com/_static/logo.png" />
+  <meta name="twitter:image" content="https://phiarchitect.com/_static/social/banner.png" />
   <meta name="twitter:image:alt" content="phi ARCHITECT" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=b4642a73" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=7a4e6df1" />
   <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../../_static/css/geometor-svg.css?v=3b7c6bb1" />
   <link rel="stylesheet" href="../../_static/css/print.css" type="text/css" media="print" />
@@ -102,6 +102,7 @@
         <section class="level-2" id="organizing-the-site-visit-photography-off-github-media-archive">
         <h2>1. Organizing the Site-Visit Photography &amp; Off-GitHub Media Archive<a class="headerlink" href="#organizing-the-site-visit-photography-off-github-media-archive" title="Link to this heading">¶</a></h2>
         <p>Eight Google Photos albums from the November 20, 2026 visit (<code class="docutils literal notranslate"><span class="pre">12:11:48–13:51:15</span> <span class="pre">PST</span></code>, <code class="docutils literal notranslate"><span class="pre">4000×2252</span></code> originals, <strong>109 files / 108 unique</strong>, <strong>356.44 MB</strong>) were unpacked into eight structured architectural zone folders under <code class="docutils literal notranslate"><span class="pre">references/photos/2026-11-20_visit/</span></code>:</p>
+        <div class="table-wrap docutils container">
         <table class="docutils align-default">
         <colgroup>
         <col style="width: 30.0%" />
@@ -159,6 +160,7 @@
         </tr>
         </tbody>
         </table>
+        </div>
         <ul>
         <li><p><strong>Git &amp; Cloud Archive Hygiene</strong>: Raw <code class="docutils literal notranslate"><span class="pre">*.jpg</span></code> masters and <code class="docutils literal notranslate"><span class="pre">480px</span></code> EXIF-transposed <code class="docutils literal notranslate"><span class="pre">.thumbs/</span></code> are git-ignored in <code class="docutils literal notranslate"><span class="pre">.gitignore</span></code> (keeping only lightweight <code class="docutils literal notranslate"><span class="pre">INDEX.md</span></code>, <code class="docutils literal notranslate"><span class="pre">PHOTO_GUIDE.md</span></code>, <code class="docutils literal notranslate"><span class="pre">photo_stations.json</span></code>, SVG plans, and <code class="docutils literal notranslate"><span class="pre">photo_map.html</span></code> in Git) and archived directly to Google Drive via <code class="docutils literal notranslate"><span class="pre">photon-platform/studio</span></code>’s no-symlink <code class="docutils literal notranslate"><span class="pre">rclone</span></code> pipeline:</p>
         <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>studio<span class="w"> </span>archive<span class="w"> </span>sync<span class="w"> </span>references/photos/2026-11-20_visit<span class="w"> </span><span class="se">\</span>
