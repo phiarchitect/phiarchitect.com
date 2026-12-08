@@ -22,6 +22,12 @@
       "description_source": "meta",
       "emblem": "https://phiarchitect.com/_static/logo.png",
       "image": "https://phiarchitect.com/_static/phi-headshot-sqr.jpg",
+      "image_thumb": "https://phiarchitect.com/_thumbs/phi-headshot-sqr_thumb_476d12b09c.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 481,
+      "image_hero": "https://phiarchitect.com/_thumbs/phi-headshot-sqr_hero_5ee007150b.webp",
+      "image_hero_width": 900,
+      "image_hero_height": 902,
       "image_alt": "phi ARCHITECT portrait",
       "labels": [
         "about"
@@ -50,6 +56,12 @@
       "description_source": "meta",
       "emblem": "https://phiarchitect.com/_static/logo.png",
       "image": "https://phiarchitect.com/_static/phi-headshot-sqr.jpg",
+      "image_thumb": "https://phiarchitect.com/_thumbs/phi-headshot-sqr_thumb_476d12b09c.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 481,
+      "image_hero": "https://phiarchitect.com/_thumbs/phi-headshot-sqr_hero_5ee007150b.webp",
+      "image_hero_width": 900,
+      "image_hero_height": 902,
       "image_alt": "phi ARCHITECT portrait"
     },
     "log/26.337-163000/index": {
@@ -420,6 +432,12 @@
       "description_source": "meta",
       "emblem": "https://phiarchitect.com/_static/logo.png",
       "image": "https://phiarchitect.com/_static/logos/phiarchitect.png",
+      "image_thumb": "https://phiarchitect.com/_thumbs/phiarchitect_thumb_2a68242508.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 481,
+      "image_hero": "https://phiarchitect.com/_thumbs/phiarchitect_hero_ea02f81f14.webp",
+      "image_hero_width": 900,
+      "image_hero_height": 902,
       "image_alt": "phi ARCHITECT",
       "facets": {
         "github_url": "https://github.com/phiarchitect",
@@ -446,6 +464,12 @@
       "description_source": "meta",
       "emblem": "https://phiarchitect.com/_static/logo.png",
       "image": "https://phiarchitect.com/_static/logos/photon.png",
+      "image_thumb": "https://phiarchitect.com/_thumbs/photon_thumb_93cf5ec2d4.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 480,
+      "image_hero": "https://phiarchitect.com/_thumbs/photon_hero_710d79fc08.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 960,
       "image_alt": "PHOTON platform",
       "facets": {
         "site_url": "https://photon-platform.github.io",
