@@ -297,6 +297,57 @@
         ]
       }
     },
+    "log/26.356-094500/index": {
+      "id": "log/26.356-094500/index",
+      "docname": "log/26.356-094500/index",
+      "type": "log",
+      "title": "The Comprehensive Investigation on Orders — Five Orgs, Seven Codices & 159 3D Solids",
+      "url": "https://phiarchitect.com/log/26.356-094500/",
+      "kicker": "phi ARCHITECT • phiarchitect.com",
+      "description": "A comprehensive synthesis of our five-organization investigation into Orders — uniting 5 hierarchical Orders hubs (22 pillars, 104 works, 134 custom SVG plates), 7 live Digital Scriptorium codices, 159 individually watertight 3D…",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.com/_static/logo.png",
+      "image": "https://phiarchitect.com/_images/orders_constellation_medallions.png",
+      "image_thumb": "https://phiarchitect.com/_thumbs/orders_constellation_medallions_thumb_bb2cba4972.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 276,
+      "image_hero": "https://phiarchitect.com/_thumbs/orders_constellation_medallions_hero_364e36b882.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 552,
+      "image_alt": "The Comprehensive Investigation on Orders — Five Orgs, Seven Codices & 159 3D Solids",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.356-094500",
+        "tags": [
+          "orders",
+          "vitruvius",
+          "vignola",
+          "palladio",
+          "dewey",
+          "linnaeus",
+          "mendeleev",
+          "lcc",
+          "mountangel",
+          "ingetrazo",
+          "webgl",
+          "medallions",
+          "collections",
+          "scriptorium",
+          "publish"
+        ],
+        "categories": [
+          "chronicle",
+          "orders",
+          "architecture",
+          "geometry",
+          "information",
+          "music",
+          "fabrication",
+          "library",
+          "science"
+        ]
+      }
+    },
     "log/index": {
       "id": "log/index",
       "docname": "log/index",
@@ -617,7 +668,7 @@
       "subtitle": "Classical canons, measured drawing plates & building classifications",
       "kicker": "phi ARCHITECT • phiarchitect.com",
       "hero_kicker": "Canonical Orders & Parametric Engine • phiarchitect/orders",
-      "description": "22 foundational architectural treatises and standards (Vitruvius, Vignola 1562, Palladio, Perrault, Gibbs, Durand, Alexander, Brand), 29 drawing plates, an exact-rational Vignola Five Orders engine, and unified building crosswalks.",
+      "description": "Five-organization Orders Constellation hub — 22 architectural treatises in 3-level collections, unified building crosswalks, and live 2D/3D studios for Vitruvius (42 solids), Vignola (45 solids), and Palladio (72 solids).",
       "description_source": "meta",
       "emblem": "https://phiarchitect.com/_static/logo.png",
       "image": "https://phiarchitect.com/_static/medallions/orders.svg",

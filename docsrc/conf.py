@@ -47,6 +47,21 @@ for _name, _url, _inv in (
         _WORKSPACE_ROOT / "orders" / "docs" / "objects.inv",
     ),
     (
+        "vitruvius",
+        "https://phiarchitect.github.io/vitruvius",
+        _WORKSPACE_ROOT / "vitruvius" / "docs" / "objects.inv",
+    ),
+    (
+        "vignola",
+        "https://phiarchitect.github.io/vignola",
+        _WORKSPACE_ROOT / "vignola" / "docs" / "objects.inv",
+    ),
+    (
+        "palladio",
+        "https://phiarchitect.github.io/palladio",
+        _WORKSPACE_ROOT / "palladio" / "docs" / "objects.inv",
+    ),
+    (
         "geometor",
         "https://geometor.com",
         _PROJECTS_ROOT / "geometor" / "geometor.com" / "docs" / "objects.inv",

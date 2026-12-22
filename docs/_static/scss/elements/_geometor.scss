@@ -21,9 +21,12 @@
   --geom-font-sans: 'Fira Sans Condensed', 'Fira Sans', sans-serif;
   --geom-fg: #18181b;
   --geom-bg: #ffffff;
+  --geom-canvas-bg: #ffffff;
   --geom-muted: #71717a;
+  --geom-border: #d4d4d8;
   --geom-point-stroke: #ffffff;
   --geom-poly-fill: #000000;
+  --geom-label-halo: #ffffff;
   --geom-accent: #c88a1e;
   --geom-accent-bg: rgba(200, 138, 30, 0.12);
   --geom-accent-border: rgba(200, 138, 30, 0.55);
@@ -35,15 +38,29 @@
   --geom-coincide: #0891b2;
   --geom-coincide-bg: rgba(8, 145, 178, 0.12);
   --geom-coincide-border: rgba(8, 145, 178, 0.55);
+  --geom-primary: var(--geom-fg);
+  --geom-secondary: var(--geom-muted);
+  --geom-text: var(--geom-fg);
+  --geom-label: var(--geom-fg);
+  --geom-point-fill: var(--geom-fg);
+  --geom-point: var(--geom-fg);
+  --geom-highlight: var(--geom-accent);
+  --geom-accent-fill: var(--geom-accent-bg);
+  --geom-carrier: var(--geom-muted);
+  --geom-stroke-primary: var(--geom-fg);
+  --geom-stroke-secondary: var(--geom-muted);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
     --geom-fg: #d6cfc5;
     --geom-bg: transparent;
+    --geom-canvas-bg: #1e1e20;
     --geom-muted: #a1a1aa;
+    --geom-border: #3d3934;
     --geom-point-stroke: #1e1e20;
     --geom-poly-fill: #d6cfc5;
+    --geom-label-halo: #1e1e20;
     --geom-accent: #e8b85a;
     --geom-accent-bg: rgba(232, 184, 90, 0.12);
     --geom-accent-border: rgba(232, 184, 90, 0.55);
@@ -55,6 +72,17 @@
     --geom-coincide: #38bdf8;
     --geom-coincide-bg: rgba(56, 189, 248, 0.14);
     --geom-coincide-border: rgba(56, 189, 248, 0.60);
+    --geom-primary: var(--geom-fg);
+    --geom-secondary: var(--geom-muted);
+    --geom-text: var(--geom-fg);
+    --geom-label: var(--geom-fg);
+    --geom-point-fill: var(--geom-fg);
+    --geom-point: var(--geom-fg);
+    --geom-highlight: var(--geom-accent);
+    --geom-accent-fill: var(--geom-accent-bg);
+    --geom-carrier: var(--geom-muted);
+    --geom-stroke-primary: var(--geom-fg);
+    --geom-stroke-secondary: var(--geom-muted);
   }
 }
 
@@ -93,13 +121,19 @@ article.book-reading-pane {
   --book-font-display: 'EB Garamond', Garamond, 'Georgia', serif;
   --book-font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
   --geom-font-sans: 'Fira Sans Condensed', 'Fira Sans', sans-serif;
+}
 
+:root,
+body.is-book-page {
   /* Geometric SVG Palette (Light lines matching text on dark codex background) */
   --geom-fg: var(--book-text, #d6cfc5);
   --geom-bg: transparent;
+  --geom-canvas-bg: var(--book-bg, #1e1e20);
   --geom-muted: #a1a1aa;
+  --geom-border: var(--book-border, #3d3934);
   --geom-point-stroke: var(--book-bg, #1e1e20);
   --geom-poly-fill: var(--book-text, #d6cfc5);
+  --geom-label-halo: var(--book-bg, #1e1e20);
   --geom-accent: #e8b85a;
   --geom-accent-bg: rgba(232, 184, 90, 0.12);
   --geom-accent-border: rgba(232, 184, 90, 0.55);
@@ -111,15 +145,33 @@ article.book-reading-pane {
   --geom-coincide: #38bdf8;
   --geom-coincide-bg: rgba(56, 189, 248, 0.14);
   --geom-coincide-border: rgba(56, 189, 248, 0.60);
+  --geom-primary: var(--geom-fg);
+  --geom-secondary: var(--geom-muted);
+  --geom-text: var(--geom-fg);
+  --geom-label: var(--geom-fg);
+  --geom-point-fill: var(--geom-fg);
+  --geom-point: var(--geom-fg);
+  --geom-highlight: var(--geom-accent);
+  --geom-accent-fill: var(--geom-accent-bg);
+  --geom-carrier: var(--geom-muted);
+  --geom-stroke-primary: var(--geom-fg);
+  --geom-stroke-secondary: var(--geom-muted);
 }
 
 body.light-mode,
-[data-theme="light"] {
+[data-theme="light"],
+body.light-mode article.book-layout,
+body.light-mode article.book-reading-pane,
+[data-theme="light"] article.book-layout,
+[data-theme="light"] article.book-reading-pane {
   --geom-fg: #18181b;
   --geom-bg: #ffffff;
+  --geom-canvas-bg: #ffffff;
   --geom-muted: #71717a;
+  --geom-border: #d4d4d8;
   --geom-point-stroke: #ffffff;
   --geom-poly-fill: #000000;
+  --geom-label-halo: #ffffff;
   --geom-accent: #c88a1e;
   --geom-accent-bg: rgba(200, 138, 30, 0.12);
   --geom-accent-border: rgba(200, 138, 30, 0.55);
@@ -131,6 +183,17 @@ body.light-mode,
   --geom-coincide: #0891b2;
   --geom-coincide-bg: rgba(8, 145, 178, 0.12);
   --geom-coincide-border: rgba(8, 145, 178, 0.55);
+  --geom-primary: var(--geom-fg);
+  --geom-secondary: var(--geom-muted);
+  --geom-text: var(--geom-fg);
+  --geom-label: var(--geom-fg);
+  --geom-point-fill: var(--geom-fg);
+  --geom-point: var(--geom-fg);
+  --geom-highlight: var(--geom-accent);
+  --geom-accent-fill: var(--geom-accent-bg);
+  --geom-carrier: var(--geom-muted);
+  --geom-stroke-primary: var(--geom-fg);
+  --geom-stroke-secondary: var(--geom-muted);
 }
 
 @media print {
@@ -140,14 +203,29 @@ body.light-mode,
   :root {
     --geom-fg: #000000;
     --geom-bg: #ffffff;
+    --geom-canvas-bg: #ffffff;
     --geom-muted: #52525b;
+    --geom-border: #a1a1aa;
     --geom-point-stroke: #ffffff;
     --geom-poly-fill: #000000;
+    --geom-label-halo: #ffffff;
     --geom-accent: #b47814;
+    --geom-accent-bg: rgba(180, 120, 40, 0.10);
     --geom-assert: #15803d;
     --geom-hyper: #1d4ed8;
     --geom-rose: #9f1239;
     --geom-coincide: #0e7490;
+    --geom-primary: var(--geom-fg);
+    --geom-secondary: var(--geom-muted);
+    --geom-text: var(--geom-fg);
+    --geom-label: var(--geom-fg);
+    --geom-point-fill: var(--geom-fg);
+    --geom-point: var(--geom-fg);
+    --geom-highlight: var(--geom-accent);
+    --geom-accent-fill: var(--geom-accent-bg);
+    --geom-carrier: var(--geom-muted);
+    --geom-stroke-primary: var(--geom-fg);
+    --geom-stroke-secondary: var(--geom-muted);
   }
 }
 
@@ -616,8 +694,9 @@ article.book-layout nav,
     margin-bottom: 0.85rem !important;
   }
 
-  /* Chapter Subtitle Rubric (.. rubric::) */
-  p.rubric {
+  /* Chapter Subtitle Rubric (.. rubric:: or :subtitle:) */
+  p.rubric,
+  p.book-page-subtitle {
     font-family: var(--book-font-serif);
     font-size: 1.22rem;
     font-style: italic;
@@ -2234,7 +2313,7 @@ img.folio-initial-cap {
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.22);
 }
 
-.book-reading-pane .book-content figure:not(.photon-svg) {
+.book-reading-pane .book-content figure:not(.photon-svg):not(.book-cover-visual) {
   margin: 1.35rem auto;
   text-align: center;
   clear: both;
@@ -4487,6 +4566,356 @@ body.light-mode .home-actions a:hover {
   }
 }
 
+/* ==========================================================================
+   Strategy C — Stacked & Centered 2026 Monograph Cover (.book-cover-masthead)
+   ========================================================================== */
+.book-header.is-book-root {
+  margin-bottom: 0.75rem;
+}
+
+.book-cover-masthead {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1.25rem;
+  max-width: 44rem;
+  margin: 0.5rem auto 2rem auto;
+  padding: 0.85rem 0 1.85rem 0;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--book-border, #3d3934);
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.book-cover-visual {
+  margin: 0 auto !important;
+  padding: 0;
+  border-radius: 0;
+  border: none;
+  background: transparent;
+  box-shadow: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 420px;
+}
+
+.book-cover-visual.plate-model {
+  border-radius: 0;
+  overflow: hidden;
+  background: transparent;
+
+  img {
+    border-radius: 0;
+    mask-image: radial-gradient(ellipse 48% 48% at 50% 50%, #000 56%, rgba(0, 0, 0, 0.72) 74%, transparent 98%);
+    -webkit-mask-image: radial-gradient(ellipse 48% 48% at 50% 50%, #000 56%, rgba(0, 0, 0, 0.72) 74%, transparent 98%);
+  }
+}
+
+.book-cover-visual.plate-dark {
+  background: transparent;
+
+  img {
+    mix-blend-mode: screen;
+  }
+}
+
+.book-cover-visual.plate-matted {
+  background: transparent;
+}
+
+.book-cover-visual .book-cover-svg,
+.book-cover-visual svg {
+  width: 100%;
+  height: auto;
+  max-height: 340px;
+  display: block;
+}
+
+.book-cover-visual img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 360px;
+  object-fit: contain;
+  margin: 0 auto !important;
+  border: none !important;
+  padding: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.book-cover-meta {
+  min-width: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.book-cover-origin {
+  font-family: var(--geom-font-sans, "Fira Sans Condensed", system-ui, sans-serif);
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--geom-accent, #e8b85a);
+  margin: 0 0 0.45rem 0 !important;
+  text-indent: 0 !important;
+  text-align: center !important;
+}
+
+h1.book-cover-title {
+  font-family: "Noto Serif Display", "Noto Serif", Georgia, serif;
+  font-size: clamp(2rem, 3.2vw, 2.75rem);
+  line-height: 1.08;
+  margin: 0 0 0.45rem 0 !important;
+  text-align: center !important;
+}
+
+.book-cover-subtitle {
+  font-style: italic;
+  font-size: 1.08rem;
+  color: var(--book-text-muted, #bcb5aa);
+  margin: 0 0 0.6rem 0 !important;
+  text-indent: 0 !important;
+  text-align: center !important;
+}
+
+.book-cover-byline {
+  font-family: var(--book-font-serif, Georgia, serif);
+  font-size: 1.02rem;
+  color: var(--book-text, #ebe6dc);
+  margin: 0 0 0.85rem 0 !important;
+  text-indent: 0 !important;
+  text-align: center !important;
+}
+
+.book-cover-excerpt {
+  font-size: 0.96rem;
+  line-height: 1.5;
+  color: var(--book-text-muted, #bcb5aa);
+  max-width: 36rem;
+  margin: 0 0 1.25rem 0 !important;
+  text-indent: 0 !important;
+  text-align: center !important;
+}
+
+.book-cover-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.55rem 0.75rem;
+  margin: 0 0 0.95rem 0;
+}
+
+.book-cover-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.48rem 1.05rem;
+  border-radius: 4px;
+  font-family: var(--geom-font-sans, "Fira Sans Condensed", system-ui, sans-serif);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none !important;
+  border: 1px solid rgba(232, 184, 90, 0.35) !important;
+  color: var(--book-text, #ebe6dc) !important;
+  background: transparent;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+
+  &.is-primary {
+    background: var(--geom-accent, #e8b85a);
+    color: #161412 !important;
+    border-color: var(--geom-accent, #e8b85a) !important;
+  }
+
+  &.is-primary:hover {
+    filter: brightness(1.07);
+  }
+
+  &.is-secondary:hover,
+  &.is-witness:hover {
+    border-color: var(--geom-accent, #e8b85a) !important;
+    color: var(--geom-accent, #e8b85a) !important;
+  }
+
+  &.is-witness {
+    font-weight: 500;
+    border-style: dashed !important;
+  }
+}
+
+.book-cover-inline-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.25rem 0.6rem;
+  font-family: var(--geom-font-sans, "Fira Sans Condensed", system-ui, sans-serif);
+  font-size: 0.88rem;
+  color: var(--book-text-muted, #9c958a);
+
+  a {
+    color: var(--book-text-muted, #bcb5aa);
+    text-decoration: none !important;
+    border-bottom: 1px solid transparent;
+    transition: color 0.15s ease, border-color 0.15s ease;
+
+    &:hover {
+      color: var(--geom-accent, #e8b85a);
+      border-bottom-color: var(--geom-accent, #e8b85a);
+    }
+  }
+
+  strong.is-active {
+    color: var(--book-text, #f4efe6);
+    font-weight: 600;
+  }
+
+  .book-inline-sep {
+    opacity: 0.45;
+  }
+
+  .book-inline-dot {
+    opacity: 0.55;
+  }
+}
+
+.book-world-nav {
+  .book-sidebar-back {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.28rem 0.5rem;
+    margin-bottom: 0.45rem;
+    font-size: 0.78rem;
+    letter-spacing: 0.08em;
+    color: var(--geom-accent, #e8b85a);
+  }
+
+  .book-sidebar-title {
+    font-family: var(--book-font-display, Georgia, serif);
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--book-text, #ebe6dc);
+    padding: 0.25rem 0.5rem 0.45rem;
+    margin-bottom: 0.3rem;
+    border-bottom: 1px solid var(--book-border, #3d3934);
+    line-height: 1.25;
+  }
+}
+
+.book-witness-dossier {
+  max-width: 56rem;
+  margin: 1.85rem auto 0 auto;
+  padding: 0.65rem 1rem;
+  border: 1px solid var(--book-border, #3d3934);
+  border-left: 3px solid var(--geom-accent, #e8b85a);
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.02);
+
+  summary {
+    cursor: pointer;
+    font-family: var(--geom-font-sans, "Fira Sans Condensed", system-ui, sans-serif);
+    font-size: 0.84rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--geom-accent, #e8b85a);
+  }
+
+  .book-witness-body {
+    margin-top: 0.65rem;
+    font-size: 0.92rem;
+    line-height: 1.5;
+
+    .line-block {
+      margin: 0;
+    }
+
+    .line {
+      margin-bottom: 0.3rem;
+    }
+  }
+}
+
+body.light-mode {
+  .book-cover-masthead {
+    background: transparent;
+    box-shadow: none;
+  }
+
+  .book-cover-visual {
+    background: transparent;
+    border: none;
+  }
+
+  .book-cover-visual.plate-dark {
+    background: transparent;
+
+    img {
+      filter: invert(1) contrast(1.06);
+      mix-blend-mode: multiply;
+    }
+  }
+
+  .book-cover-origin {
+    color: #8a5612;
+  }
+
+  .book-cover-subtitle {
+    color: #575046;
+  }
+
+  .book-cover-byline {
+    color: #1c1917;
+  }
+
+  .book-cover-btn.is-primary {
+    background: #9a6e1c;
+    border-color: #9a6e1c !important;
+    color: #ffffff !important;
+  }
+
+  .book-cover-inline-nav {
+    color: #575046;
+
+    a {
+      color: #575046;
+
+      &:hover {
+        color: #8a5612;
+        border-bottom-color: #8a5612;
+      }
+    }
+
+    strong.is-active {
+      color: #1c1917;
+    }
+  }
+
+  .book-witness-dossier {
+    background: rgba(0, 0, 0, 0.02);
+
+    summary {
+      color: #8a5612;
+    }
+  }
+}
+
+@media (max-width: 760px) {
+  .book-cover-masthead {
+    grid-template-columns: 1fr;
+    padding: 0.5rem 0 1.4rem 0;
+  }
+
+  .book-cover-visual {
+    min-height: 150px;
+  }
+}
+
 /* -------------------------------------------------------------------------
    Full-Book Outline Page, Recursive Collection Outline & Slide-Over Drawer
    ------------------------------------------------------------------------- */
@@ -4692,9 +5121,23 @@ body.light-mode .home-actions a:hover {
   color: var(--book-text) !important;
   text-decoration: none !important;
 
+  &:has(+ .book-outline-subtitle) {
+    flex: 0 1 auto;
+    min-width: 0;
+  }
+
   &:hover {
     color: var(--book-link-hover) !important;
   }
+}
+
+.book-outline-subtitle {
+  flex: 1 1 auto;
+  min-width: 8rem;
+  font-family: var(--book-font-serif);
+  font-style: italic;
+  color: var(--book-text-muted);
+  font-size: 0.92em;
 }
 
 .book-outline-item.has-children > .book-outline-row > .book-outline-title {
