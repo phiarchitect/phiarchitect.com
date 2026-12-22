@@ -2,7 +2,7 @@
 :date: 26.356-094500
 :author: phi ARCHITECT
 :categories: chronicle, orders, architecture, geometry, information, music, fabrication, library, science
-:tags: orders, vitruvius, vignola, palladio, dewey, linnaeus, mendeleev, lcc, mountangel, ingetrazo, webgl, medallions, collections, scriptorium, publish
+:tags: orders, vitruvius, vignola, palladio, dewey, linnaeus, mendeleev, lcc, mountangel, phyllotaxis, music, tonnetz, rhythms, octoechos, ingetrazo, webgl, medallions, collections, scriptorium, publish
 :featured_image: orders_constellation_medallions.png
 :card_image: orders_constellation_medallions.png
 :image: orders_constellation_medallions.png
@@ -99,20 +99,111 @@ Moving beyond static 2D elevations, every classical order and canonical building
 
 ----
 
-III. Knowledge, Nature, Geometry, Music & Fabrication Orders
+III. PHOTON Orders — Information, Natural & Periodic Codices
 ------------------------------------------------------------
 
-Beyond classical architecture, the same scholarly and parametric discipline now spans the entire five-organization network:
+- **Live Multi-Book Hub & Studies**: `photon-platform.github.io/orders <https://photon-platform.github.io/orders/>`_ · `Executable Studies <https://photon-platform.github.io/orders/studies/>`_
+- **Four Consolidated Header Codices**: Rather than fragmenting compact schedules and broadsheets across tiny repositories, **`photon-platform/orders`** unites **Melvil Dewey (1876)** (*A Classification and Subject Index*, Amherst proof witness, 44 units / 1,000 vision-verified decimal slots), **Carl Linnaeus (1735)** (*Systema Naturae*, Leiden *Editio Princeps* 12 folio broadsheets), **Dmitri Mendeleev (1869/1871)** (*Annalen der Chemie* *Tabelle II* & Russian broadside), and **Library of Congress Classification Outlines (LCC)** (50 official US public-domain folios across Schedules ``A–Z``).
 
-- **Information, Natural & Periodic Codices (`photon-platform/orders <https://photon-platform.github.io/orders/>`_)**: Consolidates four live header codices — **Dewey (1876)** (44 units / 1,000 vision-verified Amherst slots), **Linnaeus (1735)** (*Systema Naturae* Leiden broadsheets vs. Woese's Three Domains), **Mendeleev (1869/1871)** (118-element Madelung & Charles Janet ``2k²`` Left-Step tables + 3D *Vis Tellurique*), and **Library of Congress Classification Outlines** (50 official US public-domain folios wired directly to Alvar Aalto's four stepped daylight levels at **Mount Angel Abbey Library**, linking ``NA2515`` Vitruvius and ``NA2810`` Vignola right back to their physical shelves).
-- **Mathematical & Symbolic Orders (`geometor/orders <https://geometor.github.io/orders/>`_)**: Exact SymPy proofs for the straightedge-and-compass Dynamic Symmetry ladder (``1 → √2 → √3 → 2 → √5 → φ``), quadratic Metallic Means & Palladian room ratios, Schläfli ``{p, q}`` polyhedral & tiling angular defects, and Klein's 1872 *Erlanger Programm* transformation-group lattice.
-- **Harmonic & Musical Orders (`harmonic-resonance/orders <https://harmonic-resonance.github.io/orders/>`_)**: Ptolemaic/Zarlino 5-limit just intonation, Leonhard Euler's 1739 *Tonnetz* & *Gradus Suavitatis*, the Eight Gregorian Church Modes (*Octoechos*), Bjorklund Euclidean groove cycles (*Tresillo, Cinquillo, Bossa Nova, West African Bell*), and Hornbostel–Sachs decimal organology.
-- **Fabrication & Habitat Orders (`phi-WORKS/orders <https://phi-works.github.io/orders/>`_)**: ISO metric threads (``M3``–``M16``) and ISO 3 Renard preferred numbers for ``phi-WORKS/maker``, NIST PS 20 lumber modularity and Japanese *kigumi* joinery, Reuleaux kinematics, and P. A. Yeomans's 8-tier Keyline *Scale of Permanence* aligned directly to Stewart Brand's 6S shearing layers and ``holonica`` organs.
+.. figure:: photon_orders_four_codices.png
+   :alt: PHOTON Orders — Four Primary Archival Codices (Dewey 1876, Linnaeus 1735, Mendeleev 1871, LCC Subclass NA)
+   :align: center
+
+   **Primary Archival Witnesses in ``photon-platform/orders``**: Melvil Dewey's 1876 100 Divisions, Carl Linnaeus's 1735 *Clavis Systematis Sexualis*, Dmitri Mendeleev's 1871 *Tabelle II* (Groups I–VIII with *eka-* predictions 44, 68, 72), and the Library of Congress Subclass ``NA`` Architecture schedule.
+
+- **Three Structural Morphologies & Six-Order SKOS Concordance**: Aligns core **phi ARCHITECT** subjects across enumerative 1D shelf trees (*Dewey, LCC, Cutter*), synthetic multi-axis faceted lattices (*Ranganathan PMEST, UDC, SfB/OmniClass*), and orthogonal hypergraphs (*Engelbart Purple Numbers, Nelson zzstructure, Holonica*) with native W3C SKOS JSON-LD export.
+
+.. figure:: photon_orders_morphologies.png
+   :alt: Three Structural Morphologies of Information and Library Orders — Trees, Faceted PMEST, and Hypergraphs
+   :align: center
+
+   **Three Structural Morphologies of Information Orders**: comparing linear enumerative shelf trees (LCC / Dewey), Ranganathan's orthogonal PMEST faceted synthesis bridging libraries and building specifications (SfB), and multi-axis hypergraphs (*Engelbart / Nelson*).
+
+- **Mount Angel Abbey Library Spatial LCC Section**: Wires the official Library of Congress Classification schedules directly onto Alvar Aalto's four stepped daylight levels at Mount Angel Abbey Library (``0'-0"`` down to ``-28'-6"``), anchoring ``NA2515`` (Vitruvius), ``NA2810`` (Vignola), ``QA451`` (Euclid), and ``QD467`` (Periodic Law) right onto their architectural shelves.
+
+.. figure:: photon_orders_mount_angel_lcc.png
+   :alt: Mount Angel Abbey Library (Alvar Aalto, 1970) Spatial LCC Stack Section
+   :align: center
+
+   **Mount Angel Abbey Library (Alvar Aalto, 1970) — Spatial LCC Stack Section**: mapping official Library of Congress Classification schedules onto the four stepped hillside reading levels beneath the north curved clerestory scoop.
+
+- **Classification of Nature — Ranked Broadsheets vs. Phylogeny**: Models Linnaeus's 1735 five-rank hierarchy (``Regnum → Classis → Ordo → Genus → Species`` across *Lapideum*, *Vegetabile* [24 classes], and *Animale* [6 classes]) directly against Carl Woese's molecular Three-Domain phylogeny (*Bacteria, Archaea, Eukarya*), bridging directly into ``geometor/thompson``, ``geometor/phyllotaxis``, and ``phi-WORKS/propagate``.
+
+.. figure:: photon_orders_nature_taxonomy.png
+   :alt: Classification of Nature — Linnaeus 1735 Three Kingdoms vs. Woese Three-Domain Phylogeny
+   :align: center
+
+   **Classification of Nature**: Carl Linnaeus's 1735 Leiden *Systema Naturae* ranked broadsheet tree juxtaposed with modern LUCA Three-Domain molecular cladistics.
+
+- **Periodic Order of the Elements — Madelung ``(n + l, n)`` & Charles Janet Left-Step**: Derives all **118 elements** from first-principles quantum orbital filling, verifies Mendeleev's quantitative *eka-* predictions, projects Béguyer de Chancourtois's 1862 3D *Vis Tellurique*, and renders **Charles Janet's 1928 Left-Step Quantum Lattice** exhibiting exact doubled ``2k²`` period symmetry (``2, 2, 8, 8, 18, 18, 32, 32``).
+
+.. figure:: photon_orders_periodic_janet.png
+   :alt: Periodic Order of the Elements — Charles Janet (1928) Left-Step Quantum Lattice of 118 Elements
+   :align: center
+
+   **Charles Janet (1928) Left-Step Quantum Periodic Table**: exact Madelung ``(n + l, n)`` shell filling ordered monotonically across ``f`` (14), ``d`` (10), ``p`` (6), and ``s`` (2, with ``He`` above ``Be``) blocks.
 
 ----
 
-IV. Sacred Medallions & Press-Standard Hierarchical Collections
----------------------------------------------------------------
+IV. Geometry, Phyllotaxis, Musical & Fabrication Orders
+-------------------------------------------------------
+
+Beyond classical architecture and information classification, the same executable modeling discipline unites exact symbolic geometry, botanical morphogenesis, musical acoustics, and physical fabrication across the remaining sibling hubs:
+
+1. Mathematical & Symbolic Orders (`geometor/orders <https://geometor.github.io/orders/>`_)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Exact SymPy straightedge-and-compass proofs for Jay Hambidge's Dynamic Symmetry ladder (``1 → √2 → φ → √3 → 2 → √5`` with exact rational quadrances ``Q = 1, 2, 3, 4, 5``), quadratic Metallic Means & Palladio's seven ideal room ratios, Schläfli ``{p, q}`` polyhedral & tiling angular defects, and Felix Klein's 1872 *Erlanger Programm* transformation-group lattice.
+
+.. figure:: geometor_dynamic_symmetry.png
+   :alt: Mathematical and Geometric Orders — Exact SymPy Dynamic Symmetry Root Ladder (1 to √5 and φ)
+   :align: center
+
+   **Dynamic Symmetry Straightedge-and-Compass Ladder (``geometor/orders``)**: compass drops from the unit square ``O–A`` generating exact root rectangles ``√2, √3, 2, √5`` alongside midpoint ``M(½)`` swinging the golden section ``φ = (1 + √5)/2``.
+
+2. Botanical Morphogenesis — Phyllotaxis (`geometor/phyllotaxis <https://geometor.github.io/phyllotaxis/>`_)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Where Linnaeus's taxonomic keys classify living forms by discrete rank, **phyllotaxis** reveals the continuous geometric law generating botanical form directly from the golden proportion ``φ``. Using the exact golden divergence angle ``Φ = 2π(1 − 1/φ) = 2π/φ² ≈ 137.507764°`` and Vogel's apical meristem law ``r(k) = c√k``, ``geometor/phyllotaxis`` models 2D capitula, Fibonacci parastichy intersections ``(8, 13, 21, 34)``, rational continued-fraction convergents ``F_n / F_{n+2}``, and recursive 3D vascular meristem trees — bridging directly between ``geometor/orders``, D'Arcy Wentworth Thompson's *On Growth and Form* (``geometor/thompson``), and ``photon-platform/orders`` (*Classification of Nature*).
+
+.. figure:: geometor_phyllotaxis_order.png
+   :alt: Phyllotaxis — 233-Floret Golden-Angle Vogel Capitulum, (13, 21) Parastichies, and Fibonacci Convergents
+   :align: center
+
+   **Phyllotaxis — Golden-Angle Botanical Morphogenesis (``geometor/phyllotaxis``)**: 233-floret Vogel capitulum displaying opposing 13-cyan and 21-gold parastichy spirals and ringed Fibonacci spine (left), visual proof of why rational angles collapse into radial spokes while ``Φ = 137.508°`` achieves uniform isotropic packing (top right), and Fibonacci continued-fraction convergents mapped to canonical botanical orders (bottom right).
+
+3. Harmonic & Musical Orders (`harmonic-resonance/orders <https://harmonic-resonance.github.io/orders/>`_)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Unites exact rational acoustic theory with liturgical chant, global groove geometry, and decimal organology: Ptolemaic/Zarlino 5-limit just intonation, Leonhard Euler's 1739 *Tentamen* harmonic *Tonnetz* (*Speculum Musicum*) & *Gradus Suavitatis* consonance metric, maximally even Bjorklund Euclidean rhythm necklaces ``E(k, n)``, the Eight Gregorian Church Modes (*Octoechos*, feeding ``harmonic-resonance/chants``), and Hornbostel–Sachs (1914) decimal instrument classification.
+
+.. figure:: harmonic_orders_tonnetz_monochord.png
+   :alt: Harmonic and Musical Orders — Euler 1739 5-Limit Harmonic Tonnetz and Ptolemaic Monochord Consonance Ladder
+   :align: center
+
+   **Euler's 1739 Harmonic Tonnetz & Ptolemaic 5-Limit Monochord (``harmonic-resonance/orders``)**: exact rational 5-limit pitch lattice (pure ``3:2`` fifths, ``5:4`` major thirds, ``6:5`` minor thirds; Gold △ C Major ``4:5:6`` harmonic triad vs. Blue ▽ A Minor ``10:12:15`` arithmetic triad) paired with monochord string lengths, Euler's *Gradus Suavitatis*, and the Syntonic (``81/80``) & Pythagorean commas.
+
+.. figure:: harmonic_orders_rhythms_modes.png
+   :alt: Musical Orders — Euclidean Rhythm Necklaces E(k, n), Eight Gregorian Church Modes (Octoechos), and Hornbostel-Sachs Organology
+   :align: center
+
+   **Musical Orders in Time, Mode & Instrument Taxonomy (``harmonic-resonance/orders``)**: four Bjorklund Euclidean rhythm necklaces (*Tresillo* ``E(3,8)``, *Cinquillo* ``E(5,8)``, *Bossa Nova* ``E(5,16)``, *West African Bell* ``E(7,12)``), the Eight Gregorian Church Modes (*Octoechos* Authentic/Plagal ambitus, finals ``D–E–F–G``, and reciting tenors), and the five Hornbostel–Sachs (1914) acoustic families.
+
+4. Fabrication & Habitat Orders (`phi-WORKS/orders <https://phi-works.github.io/orders/>`_)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Grounds physical making and ecological land design in exact dimensional systems: ISO 3 Renard geometric preferred numbers (``R10``), ISO metric screw threads (``M3–M16``) for ``phi-WORKS/maker``, NIST PS 20 nominal-vs.-actual dressed lumber modularity and Japanese *kigumi* joinery, Franz Reuleaux kinematics, and P. A. Yeomans's 8-tier Keyline *Scale of Permanence* aligned directly to Mollison/Holmgren Permaculture Zones ``0–5``, Stewart Brand's 6S shearing layers, and ``holonica`` organs.
+
+.. figure:: phi_works_fabrication_orders.png
+   :alt: phi-WORKS Fabrication, Dimensional, and Ecological Habitat Orders — Renard R10, NIST PS 20 Lumber, and Yeomans Zones 0-5
+   :align: center
+
+   **Fabrication, Dimensional & Ecological Habitat Orders (``phi-WORKS/orders``)**: ISO 3 Renard ``R10`` geometric progression, NIST PS 20 nominal vs. exact dressed timber sections for FreeCAD/BIM, and concentric Permaculture Zones ``0–5`` aligned to Yeomans's Keyline *Scale of Permanence*.
+
+----
+
+V. Sacred Medallions & Press-Standard Hierarchical Collections
+--------------------------------------------------------------
 
 Two unifying design passes completed the entire constellation:
 
@@ -121,8 +212,8 @@ Two unifying design passes completed the entire constellation:
 
 ----
 
-V. Master Constellation Scorecard (All Live on GitHub Pages)
-------------------------------------------------------------
+VI. Master Constellation Scorecard (All Live on GitHub Pages)
+-------------------------------------------------------------
 
 .. list-table::
    :header-rows: 1
